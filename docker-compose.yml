@@ -1,0 +1,183 @@
+version: "3.9"
+
+services:
+
+  # =====================================================
+  # BACKEND API
+  # =====================================================
+
+  backend:
+
+    build:
+      context: ./backend
+
+    container_name: delbot_backend
+
+    restart: always
+
+    ports:
+      - "8000:8000"
+
+    volumes:
+      - ./backend:/app
+
+    env_file:
+      - ./backend/.env
+
+    depends_on:
+      - postgres
+      - redis
+      - qdrant
+      - minio
+      - ollama
+
+    networks:
+      - delbot_network
+
+
+  # =====================================================
+  # POSTGRES
+  # =====================================================
+
+  postgres:
+
+    image: postgres:16
+
+    container_name: delbot_postgres
+
+    restart: always
+
+    environment:
+      POSTGRES_USER: delbot
+      POSTGRES_PASSWORD: delbot123
+      POSTGRES_DB: delbot_db
+
+    ports:
+      - "5432:5432"
+
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+    networks:
+      - delbot_network
+
+
+  # =====================================================
+  # REDIS
+  # =====================================================
+
+  redis:
+
+    image: redis:7
+
+    container_name: delbot_redis
+
+    restart: always
+
+    ports:
+      - "6379:6379"
+
+    volumes:
+      - redis_data:/data
+
+    networks:
+      - delbot_network
+
+
+  # =====================================================
+  # QDRANT VECTOR DATABASE
+  # =====================================================
+
+  qdrant:
+
+    image: qdrant/qdrant
+
+    container_name: delbot_qdrant
+
+    restart: always
+
+    ports:
+      - "6333:6333"
+
+    volumes:
+      - qdrant_data:/qdrant/storage
+
+    networks:
+      - delbot_network
+
+
+  # =====================================================
+  # MINIO OBJECT STORAGE
+  # =====================================================
+
+  minio:
+
+    image: minio/minio
+
+    container_name: delbot_minio
+
+    restart: always
+
+    command: server /data --console-address ":9001"
+
+    environment:
+      MINIO_ROOT_USER: admin
+      MINIO_ROOT_PASSWORD: password123
+
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+
+    volumes:
+      - minio_data:/data
+
+    networks:
+      - delbot_network
+
+
+  # =====================================================
+  # OLLAMA
+  # =====================================================
+
+  ollama:
+
+    image: ollama/ollama
+
+    container_name: delbot_ollama
+
+    restart: always
+
+    ports:
+      - "11434:11434"
+
+    volumes:
+      - ollama_data:/root/.ollama
+
+    networks:
+      - delbot_network
+
+
+# =========================================================
+# NETWORK
+# =========================================================
+
+networks:
+
+  delbot_network:
+
+
+# =========================================================
+# VOLUMES
+# =========================================================
+
+volumes:
+
+  postgres_data:
+
+  redis_data:
+
+  qdrant_data:
+
+  minio_data:
+
+  ollama_data:

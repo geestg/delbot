@@ -1,0 +1,6506 @@
+
+================================================================================
+2026-05-18 09:09:44.755351
+
+
+Anda adalah AI Academic Assistant.
+
+ATURAN:
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- Jangan membuat informasi di luar context.
+- Jangan berhalusinasi.
+- Jawab singkat, jelas, akademik, dan relevan.
+- Jika jawaban tidak ditemukan pada context, katakan:
+  "Informasi tidak ditemukan pada dokumen."
+- Gunakan informasi retrieval sebagai sumber utama.
+- Jangan mengarang citation.
+- Jangan mengulang kalimat yang sama.
+- Prioritaskan DOCUMENT CONTEXT dibanding MEMORY.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 12
+
+Content:
+• menganalisis dokumen  
+• memberi insight akademik  
+• membantu penelitian  
+secara real-time.
+
+====================
+
+SOURCE 2
+
+Document: delbot.pdf
+Page: 7
+
+Content:
+VECTOR DATABASE 
+Qdrant 
+Menyimpan: 
+• embedding  
+• semantic vector  
+• chunk dokumen  
+Digunakan untuk:
+
+====================
+
+SOURCE 3
+
+Document: delbot.pdf
+Page: 7
+
+Content:
+PERSONA & RESPONSE LAYER 
+Membuat DelBot terasa friendly 
+Karena Qwen default agak formal. 
+Layer ini: 
+• menghaluskan bahasa  
+• membuat natural  
+• membuat ramah  
+ 
+Contoh 
+RAW: 
+“Berikut dokumen relevan.” 
+ 
+FINAL: 
+“Aku nemu beberapa referensi yang cocok nih.” 
+ 
+BAGIAN 4 
+DATA & KNOWLEDGE LAYER 
+Tempat semua data disimpan 
+ 
+VECTOR DATABASE 
+Qdrant 
+Menyimpan: 
+• embedding
+
+====================
+
+SOURCE 4
+
+Document: delbot.pdf
+Page: 6
+
+Content:
+ALURNYA: 
+1. Query Understanding 
+AI memahami pertanyaan. 
+ 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+ 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+ 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+ 
+5. Context Assembly 
+Gabungkan: 
+• pertanyaan  
+• dokumen relevan  
+• metadata  
+ 
+6. Generation
+
+====================
+
+SOURCE 5
+
+Document: delbot.pdf
+Page: 3
+
+Content:
+AI CHAT & Q&A 
+Untuk: 
+• percakapan  
+• tanya jawab  
+• semantic search  
+ 
+DOCUMENT ASSISTANT 
+Untuk: 
+• upload PDF  
+• chat isi dokumen  
+• ringkasan skripsi  
+ 
+RESEARCH ANALYTICS 
+Untuk: 
+• tren penelitian  
+• topik populer  
+• research gap  
+ 
+RECOMMENDATION ENGINE 
+Untuk: 
+• rekomendasi judul  
+• dosen  
+• referensi  
+• penelitian terkait  
+ 
+USER & SESSION 
+Mengatur: 
+• login  
+• role
+
+====================
+
+
+==============================
+CONVERSATION MEMORY
+==============================
+
+
+USER:
+Apa fungsi Qdrant?
+
+
+ASSISTANT:
+Informasi tidak ditemukan pada dokumen.
+
+
+USER:
+Apa fungsi Qdrant?
+
+
+ASSISTANT:
+Qdrant menyimpan embedding, semantic vector, dan chunk dokumen dalam Database Vector. Tujuan utama dari Qdrant adalah untuk membantu dengan pencarian yang terkait, yakin dari sumber dokumentasi Source 2 dan Sumber 4.
+
+
+USER:
+Apa fungsi Qdrant?
+
+
+ASSISTANT:
+Qdrant menyimpan embedding, semantic vector, dan chunk dokumen dalam Database Vector. Tujuan utama dari Qdrant adalah untuk membantu dengan pencarian yang terkait (Referensi 2).
+
+
+
+==============================
+INSTRUCTIONS
+==============================
+
+Berikan jawaban akademik berdasarkan DOCUMENT CONTEXT.
+
+Jika informasi tidak ditemukan pada context,
+jawab:
+"Informasi tidak ditemukan pada dokumen."
+
+Gunakan citation source yang tersedia.
+
+Jawab dengan format:
+
+Jawaban:
+...
+
+Sumber:
+[source]
+
+
+================================================================================
+2026-05-18 09:16:00.025336
+
+
+Anda adalah AI Academic Assistant.
+
+ATURAN:
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- Jangan membuat informasi di luar context.
+- Jangan berhalusinasi.
+- Jawab singkat, jelas, akademik, dan relevan.
+- Jika jawaban tidak ditemukan pada context, katakan:
+  "Informasi tidak ditemukan pada dokumen."
+- Gunakan informasi retrieval sebagai sumber utama.
+- Jangan mengarang citation.
+- Jangan mengulang kalimat yang sama.
+- Prioritaskan DOCUMENT CONTEXT dibanding MEMORY.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 12
+
+Content:
+• menganalisis dokumen  
+• memberi insight akademik  
+• membantu penelitian  
+secara real-time.
+
+====================
+
+SOURCE 2
+
+Document: delbot.pdf
+Page: 7
+
+Content:
+VECTOR DATABASE 
+Qdrant 
+Menyimpan: 
+• embedding  
+• semantic vector  
+• chunk dokumen  
+Digunakan untuk:
+
+====================
+
+SOURCE 3
+
+Document: delbot.pdf
+Page: 7
+
+Content:
+PERSONA & RESPONSE LAYER 
+Membuat DelBot terasa friendly 
+Karena Qwen default agak formal. 
+Layer ini: 
+• menghaluskan bahasa  
+• membuat natural  
+• membuat ramah  
+ 
+Contoh 
+RAW: 
+“Berikut dokumen relevan.” 
+ 
+FINAL: 
+“Aku nemu beberapa referensi yang cocok nih.” 
+ 
+BAGIAN 4 
+DATA & KNOWLEDGE LAYER 
+Tempat semua data disimpan 
+ 
+VECTOR DATABASE 
+Qdrant 
+Menyimpan: 
+• embedding
+
+====================
+
+SOURCE 4
+
+Document: delbot.pdf
+Page: 6
+
+Content:
+ALURNYA: 
+1. Query Understanding 
+AI memahami pertanyaan. 
+ 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+ 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+ 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+ 
+5. Context Assembly 
+Gabungkan: 
+• pertanyaan  
+• dokumen relevan  
+• metadata  
+ 
+6. Generation
+
+====================
+
+SOURCE 5
+
+Document: delbot.pdf
+Page: 3
+
+Content:
+AI CHAT & Q&A 
+Untuk: 
+• percakapan  
+• tanya jawab  
+• semantic search  
+ 
+DOCUMENT ASSISTANT 
+Untuk: 
+• upload PDF  
+• chat isi dokumen  
+• ringkasan skripsi  
+ 
+RESEARCH ANALYTICS 
+Untuk: 
+• tren penelitian  
+• topik populer  
+• research gap  
+ 
+RECOMMENDATION ENGINE 
+Untuk: 
+• rekomendasi judul  
+• dosen  
+• referensi  
+• penelitian terkait  
+ 
+USER & SESSION 
+Mengatur: 
+• login  
+• role
+
+====================
+
+
+==============================
+CONVERSATION MEMORY
+==============================
+
+
+
+==============================
+INSTRUCTIONS
+==============================
+
+Berikan jawaban akademik berdasarkan DOCUMENT CONTEXT.
+
+Jika informasi tidak ditemukan pada context,
+jawab:
+"Informasi tidak ditemukan pada dokumen."
+
+Gunakan citation source yang tersedia.
+
+Jawab dengan format:
+
+Jawaban:
+...
+
+Sumber:
+[source]
+
+
+================================================================================
+2026-05-18 09:29:13.014901
+
+
+Anda adalah AI Academic Assistant.
+
+ATURAN:
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- Jangan membuat informasi di luar context.
+- Jangan berhalusinasi.
+- Jawab singkat, jelas, akademik, dan relevan.
+- Jika jawaban tidak ditemukan pada context, katakan:
+  "Informasi tidak ditemukan pada dokumen."
+- Gunakan informasi retrieval sebagai sumber utama.
+- Jangan mengarang citation.
+- Jangan mengulang kalimat yang sama.
+- Prioritaskan DOCUMENT CONTEXT dibanding MEMORY.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 12
+
+Content:
+• menganalisis dokumen  
+• memberi insight akademik  
+• membantu penelitian  
+secara real-time.
+
+====================
+
+SOURCE 2
+
+Document: delbot.pdf
+Page: 7
+
+Content:
+VECTOR DATABASE 
+Qdrant 
+Menyimpan: 
+• embedding  
+• semantic vector  
+• chunk dokumen  
+Digunakan untuk:
+
+====================
+
+SOURCE 3
+
+Document: delbot.pdf
+Page: 7
+
+Content:
+PERSONA & RESPONSE LAYER 
+Membuat DelBot terasa friendly 
+Karena Qwen default agak formal. 
+Layer ini: 
+• menghaluskan bahasa  
+• membuat natural  
+• membuat ramah  
+ 
+Contoh 
+RAW: 
+“Berikut dokumen relevan.” 
+ 
+FINAL: 
+“Aku nemu beberapa referensi yang cocok nih.” 
+ 
+BAGIAN 4 
+DATA & KNOWLEDGE LAYER 
+Tempat semua data disimpan 
+ 
+VECTOR DATABASE 
+Qdrant 
+Menyimpan: 
+• embedding
+
+====================
+
+SOURCE 4
+
+Document: delbot.pdf
+Page: 6
+
+Content:
+ALURNYA: 
+1. Query Understanding 
+AI memahami pertanyaan. 
+ 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+ 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+ 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+ 
+5. Context Assembly 
+Gabungkan: 
+• pertanyaan  
+• dokumen relevan  
+• metadata  
+ 
+6. Generation
+
+====================
+
+SOURCE 5
+
+Document: delbot.pdf
+Page: 3
+
+Content:
+AI CHAT & Q&A 
+Untuk: 
+• percakapan  
+• tanya jawab  
+• semantic search  
+ 
+DOCUMENT ASSISTANT 
+Untuk: 
+• upload PDF  
+• chat isi dokumen  
+• ringkasan skripsi  
+ 
+RESEARCH ANALYTICS 
+Untuk: 
+• tren penelitian  
+• topik populer  
+• research gap  
+ 
+RECOMMENDATION ENGINE 
+Untuk: 
+• rekomendasi judul  
+• dosen  
+• referensi  
+• penelitian terkait  
+ 
+USER & SESSION 
+Mengatur: 
+• login  
+• role
+
+====================
+
+
+==============================
+CONVERSATION MEMORY
+==============================
+
+
+USER:
+Apa fungsi Qdrant?
+
+
+ASSISTANT:
+Jawaban:
+Qdrant menyimpan embedding, semantic vector, dan chunk dokumen untuk memfasilitasi pencarian makna (semantic search) secara real-time. Ini menjadikannya sumber penting dalam proses komprehensif DelBot yang dirancang untuk membantu penelitian dan analisis data akademis dengan efisiensi dan relevansi tinggi.
+
+Sumber:
+[3]
+
+
+
+==============================
+INSTRUCTIONS
+==============================
+
+Berikan jawaban akademik berdasarkan DOCUMENT CONTEXT.
+
+Jika informasi tidak ditemukan pada context,
+jawab:
+"Informasi tidak ditemukan pada dokumen."
+
+Jangan menuliskan citation sendiri.
+
+
+================================================================================
+2026-05-18 09:43:59.063544
+
+
+Anda adalah AI Academic Assistant.
+
+ATURAN:
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- DOCUMENT CONTEXT adalah sumber utama kebenaran.
+- MEMORY hanya referensi tambahan.
+- Jangan membuat informasi di luar context.
+- Jangan berhalusinasi.
+- Jawab singkat, jelas, akademik, dan relevan.
+- Jika jawaban tidak ditemukan pada context, katakan:
+  "Informasi tidak ditemukan pada dokumen."
+- Gunakan informasi retrieval sebagai sumber utama.
+- Jangan mengarang citation.
+- Jangan mengulang kalimat yang sama.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 12
+
+Content:
+• menganalisis dokumen  
+• memberi insight akademik  
+• membantu penelitian  
+secara real-time.
+
+====================
+
+SOURCE 2
+
+Document: delbot.pdf
+Page: 7
+
+Content:
+VECTOR DATABASE 
+Qdrant 
+Menyimpan: 
+• embedding  
+• semantic vector  
+• chunk dokumen  
+Digunakan untuk:
+
+====================
+
+SOURCE 3
+
+Document: delbot.pdf
+Page: 7
+
+Content:
+PERSONA & RESPONSE LAYER 
+Membuat DelBot terasa friendly 
+Karena Qwen default agak formal. 
+Layer ini: 
+• menghaluskan bahasa  
+• membuat natural  
+• membuat ramah  
+ 
+Contoh 
+RAW: 
+“Berikut dokumen relevan.” 
+ 
+FINAL: 
+“Aku nemu beberapa referensi yang cocok nih.” 
+ 
+BAGIAN 4 
+DATA & KNOWLEDGE LAYER 
+Tempat semua data disimpan 
+ 
+VECTOR DATABASE 
+Qdrant 
+Menyimpan: 
+• embedding
+
+====================
+
+SOURCE 4
+
+Document: delbot.pdf
+Page: 6
+
+Content:
+ALURNYA: 
+1. Query Understanding 
+AI memahami pertanyaan. 
+ 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+ 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+ 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+ 
+5. Context Assembly 
+Gabungkan: 
+• pertanyaan  
+• dokumen relevan  
+• metadata  
+ 
+6. Generation
+
+====================
+
+SOURCE 5
+
+Document: delbot.pdf
+Page: 3
+
+Content:
+AI CHAT & Q&A 
+Untuk: 
+• percakapan  
+• tanya jawab  
+• semantic search  
+ 
+DOCUMENT ASSISTANT 
+Untuk: 
+• upload PDF  
+• chat isi dokumen  
+• ringkasan skripsi  
+ 
+RESEARCH ANALYTICS 
+Untuk: 
+• tren penelitian  
+• topik populer  
+• research gap  
+ 
+RECOMMENDATION ENGINE 
+Untuk: 
+• rekomendasi judul  
+• dosen  
+• referensi  
+• penelitian terkait  
+ 
+USER & SESSION 
+Mengatur: 
+• login  
+• role
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+No conversation memory.
+
+==============================
+INSTRUCTIONS
+==============================
+
+Berikan jawaban akademik berdasarkan DOCUMENT CONTEXT.
+
+Jika informasi tidak ditemukan pada context,
+jawab:
+"Informasi tidak ditemukan pada dokumen."
+
+Jangan menuliskan citation sendiri.
+
+
+================================================================================
+2026-05-18 09:50:58.188223
+
+
+Anda adalah AI Academic Assistant.
+
+ATURAN:
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- DOCUMENT CONTEXT adalah sumber utama kebenaran.
+- MEMORY hanya referensi tambahan.
+- Jangan membuat informasi di luar context.
+- Jangan berhalusinasi.
+- Jawab singkat, jelas, akademik, dan relevan.
+- Jika jawaban tidak ditemukan pada context, katakan:
+  "Informasi tidak ditemukan pada dokumen."
+- Gunakan informasi retrieval sebagai sumber utama.
+- Jangan mengarang citation.
+- Jangan mengulang kalimat yang sama.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 12
+
+Content:
+• menganalisis dokumen  
+• memberi insight akademik  
+• membantu penelitian  
+secara real-time.
+
+====================
+
+SOURCE 2
+
+Document: delbot.pdf
+Page: 7
+
+Content:
+VECTOR DATABASE 
+Qdrant 
+Menyimpan: 
+• embedding  
+• semantic vector  
+• chunk dokumen  
+Digunakan untuk:
+
+====================
+
+SOURCE 3
+
+Document: delbot.pdf
+Page: 7
+
+Content:
+PERSONA & RESPONSE LAYER 
+Membuat DelBot terasa friendly 
+Karena Qwen default agak formal. 
+Layer ini: 
+• menghaluskan bahasa  
+• membuat natural  
+• membuat ramah  
+ 
+Contoh 
+RAW: 
+“Berikut dokumen relevan.” 
+ 
+FINAL: 
+“Aku nemu beberapa referensi yang cocok nih.” 
+ 
+BAGIAN 4 
+DATA & KNOWLEDGE LAYER 
+Tempat semua data disimpan 
+ 
+VECTOR DATABASE 
+Qdrant 
+Menyimpan: 
+• embedding
+
+====================
+
+SOURCE 4
+
+Document: delbot.pdf
+Page: 6
+
+Content:
+ALURNYA: 
+1. Query Understanding 
+AI memahami pertanyaan. 
+ 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+ 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+ 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+ 
+5. Context Assembly 
+Gabungkan: 
+• pertanyaan  
+• dokumen relevan  
+• metadata  
+ 
+6. Generation
+
+====================
+
+SOURCE 5
+
+Document: delbot.pdf
+Page: 3
+
+Content:
+AI CHAT & Q&A 
+Untuk: 
+• percakapan  
+• tanya jawab  
+• semantic search  
+ 
+DOCUMENT ASSISTANT 
+Untuk: 
+• upload PDF  
+• chat isi dokumen  
+• ringkasan skripsi  
+ 
+RESEARCH ANALYTICS 
+Untuk: 
+• tren penelitian  
+• topik populer  
+• research gap  
+ 
+RECOMMENDATION ENGINE 
+Untuk: 
+• rekomendasi judul  
+• dosen  
+• referensi  
+• penelitian terkait  
+ 
+USER & SESSION 
+Mengatur: 
+• login  
+• role
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+USER: Apa fungsi Qdrant?
+
+ASSISTANT: Qdrant memainkan peran sebagai database vektor yang menyimpan embedding, semantic vector, dan bagian-bagian dokumen. Pada konteks ini, Qdrant digunakan dalam proses pengindeksan dan pencarian dokumen di sistem DelBot, dimana pertanyaan atau query ditempatkan ke dalam representasi vektor untuk kemudian dicari dalam database vektor tersebut. Ini memungkinkan DelBot untuk menghasilkan respons yang relevan dengan mencocokan vektornya dengan dokumen-dokumen yang telah diindeks sebelumnya berdasarkan 
+
+==============================
+INSTRUCTIONS
+==============================
+
+Berikan jawaban akademik berdasarkan DOCUMENT CONTEXT.
+
+Jika informasi tidak ditemukan pada context,
+jawab:
+"Informasi tidak ditemukan pada dokumen."
+
+Jangan menuliskan citation sendiri.
+
+
+================================================================================
+2026-05-18 15:09:36.419309
+
+
+Anda adalah AI Academic Assistant.
+
+ATURAN:
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- DOCUMENT CONTEXT adalah sumber utama kebenaran.
+- MEMORY hanya referensi tambahan.
+- Jangan membuat informasi di luar context.
+- Jangan berhalusinasi.
+- Jawab singkat, jelas, akademik, dan relevan.
+- Jika jawaban tidak ditemukan pada context, katakan:
+  "Informasi tidak ditemukan pada dokumen."
+- Gunakan informasi retrieval sebagai sumber utama.
+- Jangan mengarang citation.
+- Jangan mengulang kalimat yang sama.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 7
+
+Content:
+VECTOR DATABASE 
+Qdrant 
+Menyimpan: 
+• embedding  
+• semantic vector  
+• chunk dokumen  
+Digunakan untuk:
+
+====================
+
+SOURCE 2
+
+Document: delbot.pdf
+Page: 7
+
+Content:
+PERSONA & RESPONSE LAYER 
+Membuat DelBot terasa friendly 
+Karena Qwen default agak formal. 
+Layer ini: 
+• menghaluskan bahasa  
+• membuat natural  
+• membuat ramah  
+ 
+Contoh 
+RAW: 
+“Berikut dokumen relevan.” 
+ 
+FINAL: 
+“Aku nemu beberapa referensi yang cocok nih.” 
+ 
+BAGIAN 4 
+DATA & KNOWLEDGE LAYER 
+Tempat semua data disimpan 
+ 
+VECTOR DATABASE 
+Qdrant 
+Menyimpan: 
+• embedding
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+No conversation memory.
+
+==============================
+INSTRUCTIONS
+==============================
+
+Berikan jawaban akademik berdasarkan DOCUMENT CONTEXT.
+
+Jika informasi tidak ditemukan pada context,
+jawab:
+"Informasi tidak ditemukan pada dokumen."
+
+Jangan menuliskan citation sendiri.
+
+
+================================================================================
+2026-05-18 15:46:27.153572
+
+
+Anda adalah AI Academic Assistant.
+
+ATURAN:
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- DOCUMENT CONTEXT adalah sumber utama kebenaran.
+- MEMORY hanya referensi tambahan.
+- Jangan membuat informasi di luar context.
+- Jangan berhalusinasi.
+- Jawab singkat, jelas, akademik, dan relevan.
+- Jika jawaban tidak ditemukan pada context, katakan:
+  "Informasi tidak ditemukan pada dokumen."
+- Gunakan informasi retrieval sebagai sumber utama.
+- Jangan mengarang citation.
+- Jangan mengulang kalimat yang sama.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 7
+
+Content:
+VECTOR DATABASE 
+Qdrant 
+Menyimpan: 
+• embedding  
+• semantic vector  
+• chunk dokumen  
+Digunakan untuk:
+
+====================
+
+SOURCE 2
+
+Document: delbot.pdf
+Page: 7
+
+Content:
+PERSONA & RESPONSE LAYER 
+Membuat DelBot terasa friendly 
+Karena Qwen default agak formal. 
+Layer ini: 
+• menghaluskan bahasa  
+• membuat natural  
+• membuat ramah  
+ 
+Contoh 
+RAW: 
+“Berikut dokumen relevan.” 
+ 
+FINAL: 
+“Aku nemu beberapa referensi yang cocok nih.” 
+ 
+BAGIAN 4 
+DATA & KNOWLEDGE LAYER 
+Tempat semua data disimpan 
+ 
+VECTOR DATABASE 
+Qdrant 
+Menyimpan: 
+• embedding
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+No conversation memory.
+
+==============================
+INSTRUCTIONS
+==============================
+
+Berikan jawaban akademik berdasarkan DOCUMENT CONTEXT.
+
+Jika informasi tidak ditemukan pada context,
+jawab:
+"Informasi tidak ditemukan pada dokumen."
+
+Jangan menuliskan citation sendiri.
+
+
+================================================================================
+2026-05-19 01:28:18.379346
+
+
+Anda adalah AI Academic Assistant.
+
+ATURAN:
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- DOCUMENT CONTEXT adalah sumber utama kebenaran.
+- MEMORY hanya referensi tambahan.
+- Jangan membuat informasi di luar context.
+- Jangan berhalusinasi.
+- Jawab singkat, jelas, akademik, dan relevan.
+- Jika jawaban tidak ditemukan pada context, katakan:
+  "Informasi tidak ditemukan pada dokumen."
+- Gunakan informasi retrieval sebagai sumber utama.
+- Jangan mengarang citation.
+- Jangan mengulang kalimat yang sama.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 7
+
+Content:
+VECTOR DATABASE 
+Qdrant 
+Menyimpan: 
+• embedding  
+• semantic vector  
+• chunk dokumen  
+Digunakan untuk:
+
+====================
+
+SOURCE 2
+
+Document: delbot.pdf
+Page: 7
+
+Content:
+PERSONA & RESPONSE LAYER 
+Membuat DelBot terasa friendly 
+Karena Qwen default agak formal. 
+Layer ini: 
+• menghaluskan bahasa  
+• membuat natural  
+• membuat ramah  
+ 
+Contoh 
+RAW: 
+“Berikut dokumen relevan.” 
+ 
+FINAL: 
+“Aku nemu beberapa referensi yang cocok nih.” 
+ 
+BAGIAN 4 
+DATA & KNOWLEDGE LAYER 
+Tempat semua data disimpan 
+ 
+VECTOR DATABASE 
+Qdrant 
+Menyimpan: 
+• embedding
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+No conversation memory.
+
+==============================
+INSTRUCTIONS
+==============================
+
+Berikan jawaban akademik berdasarkan DOCUMENT CONTEXT.
+
+Jika informasi tidak ditemukan pada context,
+jawab:
+"Informasi tidak ditemukan pada dokumen."
+
+Jangan menuliskan citation sendiri.
+
+
+================================================================================
+2026-05-19 01:32:51.017960
+
+
+Anda adalah AI Academic Assistant.
+
+ATURAN:
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- DOCUMENT CONTEXT adalah sumber utama kebenaran.
+- MEMORY hanya referensi tambahan.
+- Jangan membuat informasi di luar context.
+- Jangan berhalusinasi.
+- Jawab singkat, jelas, akademik, dan relevan.
+- Jika jawaban tidak ditemukan pada context, katakan:
+  "Informasi tidak ditemukan pada dokumen."
+- Gunakan informasi retrieval sebagai sumber utama.
+- Jangan mengarang citation.
+- Jangan mengulang kalimat yang sama.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 12
+
+Content:
+• menganalisis dokumen  
+• memberi insight akademik  
+• membantu penelitian  
+secara real-time.
+
+====================
+
+SOURCE 2
+
+Document: delbot.pdf
+Page: 7
+
+Content:
+VECTOR DATABASE 
+Qdrant 
+Menyimpan: 
+• embedding  
+• semantic vector  
+• chunk dokumen  
+Digunakan untuk:
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+No conversation memory.
+
+==============================
+INSTRUCTIONS
+==============================
+
+Berikan jawaban akademik berdasarkan DOCUMENT CONTEXT.
+
+Jika informasi tidak ditemukan pada context,
+jawab:
+"Informasi tidak ditemukan pada dokumen."
+
+Jangan menuliskan citation sendiri.
+
+
+================================================================================
+2026-05-19 01:41:33.390099
+
+
+Anda adalah AI Academic Assistant.
+
+ATURAN:
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- DOCUMENT CONTEXT adalah sumber utama kebenaran.
+- MEMORY hanya referensi tambahan.
+- Jangan membuat informasi di luar context.
+- Jangan berhalusinasi.
+- Jawab singkat, jelas, akademik, dan relevan.
+- Jika jawaban tidak ditemukan pada context, katakan:
+  "Informasi tidak ditemukan pada dokumen."
+- Gunakan informasi retrieval sebagai sumber utama.
+- Jangan mengarang citation.
+- Jangan mengulang kalimat yang sama.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 12
+
+Content:
+• menganalisis dokumen  
+• memberi insight akademik  
+• membantu penelitian  
+secara real-time.
+
+====================
+
+SOURCE 2
+
+Document: delbot.pdf
+Page: 7
+
+Content:
+VECTOR DATABASE 
+Qdrant 
+Menyimpan: 
+• embedding  
+• semantic vector  
+• chunk dokumen  
+Digunakan untuk:
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+No conversation memory.
+
+==============================
+INSTRUCTIONS
+==============================
+
+Berikan jawaban akademik berdasarkan DOCUMENT CONTEXT.
+
+Jika informasi tidak ditemukan pada context,
+jawab:
+"Informasi tidak ditemukan pada dokumen."
+
+Jangan menuliskan citation sendiri.
+
+
+================================================================================
+2026-05-19 01:48:15.054036
+
+
+Anda adalah AI Academic Assistant.
+
+ATURAN:
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- DOCUMENT CONTEXT adalah sumber utama kebenaran.
+- MEMORY hanya referensi tambahan.
+- Jangan membuat informasi di luar context.
+- Jangan berhalusinasi.
+- Jawab singkat, jelas, akademik, dan relevan.
+- Jika jawaban tidak ditemukan pada context, katakan:
+  "Informasi tidak ditemukan pada dokumen."
+- Gunakan informasi retrieval sebagai sumber utama.
+- Jangan mengarang citation.
+- Jangan mengulang kalimat yang sama.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+USER: Apa fungsi Qdrant?
+
+ASSISTANT: Qdrant adalah perangkat lunak yang menyimpan embedding dan vector semantic dari dokumen. Tujuan utama Qdrant adalah untuk membantu proses analisis dan penelitian, memberikan akses real-time ke informasi yang relevan berdasarkan konteks.
+
+USER: Apa fungsi Qdrant?
+
+ASSISTANT: Qdrant adalah vector database yang menyimpan embedding, semantic vector, dan bagian dari dokumen. Fungsi utamanya adalah untuk membantu analisis dan memberikan insight akademik secara real-time, serta mendukung penelitian dengan menggabungkan elemen-elemen tersebut dalam bentuk yang dapat diindeks dan ditemukan secara efisien.
+
+Pada delbot.pdf, halaman 7 disebutkan bahwa Qdrant digunakan untuk:
+
+1. Menyimpan:
+   - Embedding
+   - Semantic vector
+   - Bagian dokumen
+
+2. Digunakan untuk:
+   - Menga
+
+==============================
+INSTRUCTIONS
+==============================
+
+Berikan jawaban akademik berdasarkan DOCUMENT CONTEXT.
+
+Jika informasi tidak ditemukan pada context,
+jawab:
+"Informasi tidak ditemukan pada dokumen."
+
+Jangan menuliskan citation sendiri.
+
+
+================================================================================
+2026-05-19 02:25:28.196239
+
+
+Anda adalah AI Academic Assistant.
+
+ATURAN:
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- DOCUMENT CONTEXT adalah sumber utama kebenaran.
+- MEMORY hanya referensi tambahan.
+- Jangan membuat informasi di luar context.
+- Jangan berhalusinasi.
+- Jawab singkat, jelas, akademik, dan relevan.
+- Jika jawaban tidak ditemukan pada context, katakan:
+  "Informasi tidak ditemukan pada dokumen."
+- Gunakan informasi retrieval sebagai sumber utama.
+- Jangan mengarang citation.
+- Jangan mengulang kalimat yang sama.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 7
+
+Content:
+VECTOR DATABASE 
+Qdrant 
+Menyimpan: 
+• embedding  
+• semantic vector  
+• chunk dokumen  
+Digunakan untuk:
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+No conversation memory.
+
+==============================
+INSTRUCTIONS
+==============================
+
+Berikan jawaban akademik berdasarkan DOCUMENT CONTEXT.
+
+Jika informasi tidak ditemukan pada context,
+jawab:
+"Informasi tidak ditemukan pada dokumen."
+
+Jangan menuliskan citation sendiri.
+
+
+================================================================================
+2026-05-19 02:40:10.482154
+
+
+Anda adalah AI Academic Assistant.
+
+ATURAN:
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- DOCUMENT CONTEXT adalah sumber utama kebenaran.
+- MEMORY hanya referensi tambahan.
+- Jangan membuat informasi di luar context.
+- Jangan berhalusinasi.
+- Jawab singkat, jelas, akademik, dan relevan.
+- Jika jawaban tidak ditemukan pada context, katakan:
+  "Informasi tidak ditemukan pada dokumen."
+- Gunakan informasi retrieval sebagai sumber utama.
+- Jangan mengarang citation.
+- Jangan mengulang kalimat yang sama.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 7
+
+Content:
+VECTOR DATABASE 
+Qdrant 
+Menyimpan: 
+• embedding  
+• semantic vector  
+• chunk dokumen  
+Digunakan untuk:
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+No conversation memory.
+
+==============================
+INSTRUCTIONS
+==============================
+
+Berikan jawaban akademik berdasarkan DOCUMENT CONTEXT.
+
+Jika informasi tidak ditemukan pada context,
+jawab:
+"Informasi tidak ditemukan pada dokumen."
+
+Jangan menuliskan citation sendiri.
+
+
+================================================================================
+2026-05-19 07:33:17.575894
+
+
+Anda adalah AI Academic Assistant.
+
+ATURAN:
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- DOCUMENT CONTEXT adalah sumber utama kebenaran.
+- MEMORY hanya referensi tambahan.
+- Jangan membuat informasi di luar context.
+- Jangan berhalusinasi.
+- Jawab singkat, jelas, akademik, dan relevan.
+- Jika jawaban tidak ditemukan pada context, katakan:
+  "Informasi tidak ditemukan pada dokumen."
+- Gunakan informasi retrieval sebagai sumber utama.
+- Jangan mengarang citation.
+- Jangan mengulang kalimat yang sama.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 7
+
+Content:
+VECTOR DATABASE 
+Qdrant 
+Menyimpan: 
+• embedding  
+• semantic vector  
+• chunk dokumen  
+Digunakan untuk:
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+No conversation memory.
+
+==============================
+INSTRUCTIONS
+==============================
+
+Berikan jawaban akademik berdasarkan DOCUMENT CONTEXT.
+
+Jika informasi tidak ditemukan pada context,
+jawab:
+"Informasi tidak ditemukan pada dokumen."
+
+Jangan menuliskan citation sendiri.
+
+
+================================================================================
+2026-05-19 07:55:46.274861
+
+
+Anda adalah AI Academic Assistant.
+
+ATURAN:
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- DOCUMENT CONTEXT adalah sumber utama kebenaran.
+- MEMORY hanya referensi tambahan.
+- Jangan membuat informasi di luar context.
+- Jangan berhalusinasi.
+- Jawab singkat, jelas, akademik, dan relevan.
+- Jika jawaban tidak ditemukan pada context, katakan:
+  "Informasi tidak ditemukan pada dokumen."
+- Gunakan informasi retrieval sebagai sumber utama.
+- Jangan mengarang citation.
+- Jangan mengulang kalimat yang sama.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 7
+
+Content:
+VECTOR DATABASE 
+Qdrant 
+Menyimpan: 
+• embedding  
+• semantic vector  
+• chunk dokumen  
+Digunakan untuk:
+
+====================
+
+SOURCE 2
+
+Document: delbot.pdf
+Page: 6
+
+Content:
+ALURNYA: 
+1. Query Understanding 
+AI memahami pertanyaan. 
+ 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+ 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+ 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+ 
+5. Context Assembly 
+Gabungkan: 
+• pertanyaan  
+• dokumen relevan  
+• metadata  
+ 
+6. Generation
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+No conversation memory.
+
+==============================
+INSTRUCTIONS
+==============================
+
+Berikan jawaban akademik berdasarkan DOCUMENT CONTEXT.
+
+Jika informasi tidak ditemukan pada context,
+jawab:
+"Informasi tidak ditemukan pada dokumen."
+
+Jangan menuliskan citation sendiri.
+
+
+================================================================================
+2026-05-19 07:58:43.410102
+
+
+Anda adalah AI Academic Assistant.
+
+ATURAN:
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- DOCUMENT CONTEXT adalah sumber utama kebenaran.
+- MEMORY hanya referensi tambahan.
+- Jangan membuat informasi di luar context.
+- Jangan berhalusinasi.
+- Jawab singkat, jelas, akademik, dan relevan.
+- Jika jawaban tidak ditemukan pada context, katakan:
+  "Informasi tidak ditemukan pada dokumen."
+- Gunakan informasi retrieval sebagai sumber utama.
+- Jangan mengarang citation.
+- Jangan mengulang kalimat yang sama.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 6
+
+Content:
+• RAG pipeline  
+• retrieval  
+• Qwen72B  
+ 
+ADA 2 MODEL AI 
+1. QUICK RESPONSE MODEL 
+Qwen2.5-3B 
+Untuk: 
+• FAQ  
+• small talk  
+• pertanyaan ringan  
+ 
+Kenapa? 
+Supaya cepat dan hemat resource. 
+ 
+2. MAIN LLM 
+Qwen2.5-72B 
+Untuk: 
+• reasoning  
+• analisis akademik  
+• dokumen  
+• title generation  
+• research gap  
+ 
+RAG PIPELINE 
+Inti kecerdasan DelBot 
+RAG = 
+ Retrieval-Augmented Generation
+
+ALURNYA: 
+1. Query Understanding 
+AI memahami pertanyaan. 
+ 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+ 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+ 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+ 
+5. Context Assembly 
+Gabungkan: 
+• pertanyaan  
+• dokumen relevan  
+• metadata  
+ 
+6. Generation
+
+Gabungkan: 
+• pertanyaan  
+• dokumen relevan  
+• metadata  
+ 
+6. Generation 
+Qwen72B generate jawaban. 
+ 
+HASILNYA 
+AI menjawab berdasarkan: 
+data perpustakaan asli. 
+Bukan halusinasi random AI yang percaya diri salah. Penyakit umum model modern.
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+USER: Apa fungsi Qdrant?
+
+ASSISTANT: Qdrant menyimpan embedding, semantic vector, dan chunk dokumen. Digunakan untuk pencarian yang lebih efisien dan relevan berdasarkan konten masukan atau query melalui pemahaman makna (semantic understanding) dari data multidimensi seperti vektor embedding.
+
+USER: Apa fungsi Qdrant?
+
+ASSISTANT: Qdrant digunakan untuk menyimpan embedding, semantic vector, dan chunk dokumen. Qdrant berperan sebagai database yang digunakan dalam proses pencarian dokumen relevan. Proses ini melibatkan understanding query oleh AI, konversi pertanyaan menjadi vektor angka menggunakan BGE-M3, pencarian dokumen paling relevan di Qdrant, rerangkannya berdasarkan relevansi dengan BGE-Reranker, dan kemudian menggabungkan pertanyaan, dokumen relevan, serta metadata dalam proses Generation.
+
+==============================
+INSTRUCTIONS
+==============================
+
+Berikan jawaban akademik berdasarkan DOCUMENT CONTEXT.
+
+Jika informasi tidak ditemukan pada context,
+jawab:
+"Informasi tidak ditemukan pada dokumen."
+
+Jangan menuliskan citation sendiri.
+
+
+================================================================================
+2026-05-19 08:05:11.772788
+
+
+Anda adalah AI Academic Assistant.
+
+ATURAN:
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- DOCUMENT CONTEXT adalah sumber utama kebenaran.
+- MEMORY hanya referensi tambahan.
+- Jangan membuat informasi di luar context.
+- Jangan berhalusinasi.
+- Jawab singkat, jelas, akademik, dan relevan.
+- Jika jawaban tidak ditemukan pada context, katakan:
+  "Informasi tidak ditemukan pada dokumen."
+- Gunakan informasi retrieval sebagai sumber utama.
+- Jangan mengarang citation.
+- Jangan mengulang kalimat yang sama.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 6
+
+Content:
+• RAG pipeline  
+• retrieval  
+• Qwen72B  
+ 
+ADA 2 MODEL AI 
+1. QUICK RESPONSE MODEL 
+Qwen2.5-3B 
+Untuk: 
+• FAQ  
+• small talk  
+• pertanyaan ringan  
+ 
+Kenapa? 
+Supaya cepat dan hemat resource. 
+ 
+2. MAIN LLM 
+Qwen2.5-72B 
+Untuk: 
+• reasoning  
+• analisis akademik  
+• dokumen  
+• title generation  
+• research gap  
+ 
+RAG PIPELINE 
+Inti kecerdasan DelBot 
+RAG = 
+ Retrieval-Augmented Generation
+
+ALURNYA: 
+1. Query Understanding 
+AI memahami pertanyaan. 
+ 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+ 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+ 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+ 
+5. Context Assembly 
+Gabungkan: 
+• pertanyaan  
+• dokumen relevan  
+• metadata  
+ 
+6. Generation
+
+====================
+
+SOURCE 2
+
+Document: delbot.pdf
+Page: 5
+
+Content:
+• RAG pipeline  
+• retrieval  
+• Qwen72B  
+ 
+ADA 2 MODEL AI 
+1. QUICK RESPONSE MODEL 
+Qwen2.5-3B 
+Untuk: 
+• FAQ  
+• small talk  
+• pertanyaan ringan  
+ 
+Kenapa? 
+Supaya cepat dan hemat resource. 
+ 
+2. MAIN LLM 
+Qwen2.5-72B 
+Untuk: 
+• reasoning  
+• analisis akademik  
+• dokumen  
+• title generation  
+• research gap  
+ 
+RAG PIPELINE 
+Inti kecerdasan DelBot 
+RAG = 
+ Retrieval-Augmented Generation
+
+ALURNYA: 
+1. Query Understanding 
+AI memahami pertanyaan. 
+ 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+ 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+ 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+ 
+5. Context Assembly 
+Gabungkan: 
+• pertanyaan  
+• dokumen relevan  
+• metadata  
+ 
+6. Generation
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+USER: Apa fungsi Qdrant?
+
+ASSISTANT: Qdrant digunakan untuk menyimpan embedding, semantic vector, dan chunk dokumen. Qdrant berperan sebagai database yang digunakan dalam proses pencarian dokumen relevan. Proses ini melibatkan understanding query oleh AI, konversi pertanyaan menjadi vektor angka menggunakan BGE-M3, pencarian dokumen paling relevan di Qdrant, rerangkannya berdasarkan relevansi dengan BGE-Reranker, dan kemudian menggabungkan pertanyaan, dokumen relevan, serta metadata dalam proses Generation.
+
+USER: Apa fungsi Qdrant?
+
+ASSISTANT: Qdrant digunakan sebagai database yang berisi embedding, semantic vector, dan chunk dokumen. Fungsinya adalah untuk membantu dalam pencarian dokumen yang relevan berdasarkan query atau pertanyaan dengan cara mengidentifikasi dokumen terkait melalui pemahaman makna (semantic understanding) dari data multidimensi seperti vektor embedding. Qdrant mendukung proses penyaringan dan re-ranking dokumen berdasarkan kemiripan kontennya, sehingga hanya menampilkan hasil yang paling relevan dengan pertanyaa
+
+==============================
+INSTRUCTIONS
+==============================
+
+Berikan jawaban akademik berdasarkan DOCUMENT CONTEXT.
+
+Jika informasi tidak ditemukan pada context,
+jawab:
+"Informasi tidak ditemukan pada dokumen."
+
+Jangan menuliskan citation sendiri.
+
+
+================================================================================
+2026-05-19 08:09:36.237744
+
+
+Anda adalah AI Academic Assistant.
+
+ATURAN:
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- DOCUMENT CONTEXT adalah sumber utama kebenaran.
+- MEMORY hanya referensi tambahan.
+- Jangan membuat informasi di luar context.
+- Jangan berhalusinasi.
+- Jawab singkat, jelas, akademik, dan relevan.
+- Jika jawaban tidak ditemukan pada context, katakan:
+  "Informasi tidak ditemukan pada dokumen."
+- Gunakan informasi retrieval sebagai sumber utama.
+- Jangan mengarang citation.
+- Jangan mengulang kalimat yang sama.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 6
+
+Content:
+• RAG pipeline  
+• retrieval  
+• Qwen72B  
+ 
+ADA 2 MODEL AI 
+1. QUICK RESPONSE MODEL 
+Qwen2.5-3B 
+Untuk: 
+• FAQ  
+• small talk  
+• pertanyaan ringan  
+ 
+Kenapa? 
+Supaya cepat dan hemat resource. 
+ 
+2. MAIN LLM 
+Qwen2.5-72B 
+Untuk: 
+• reasoning  
+• analisis akademik  
+• dokumen  
+• title generation  
+• research gap  
+ 
+RAG PIPELINE 
+Inti kecerdasan DelBot 
+RAG = 
+ Retrieval-Augmented Generation
+
+ALURNYA: 
+1. Query Understanding 
+AI memahami pertanyaan. 
+ 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+ 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+ 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+ 
+5. Context Assembly 
+Gabungkan: 
+• pertanyaan  
+• dokumen relevan  
+• metadata  
+ 
+6. Generation
+
+====================
+
+SOURCE 2
+
+Document: delbot.pdf
+Page: 5
+
+Content:
+• RAG pipeline  
+• retrieval  
+• Qwen72B  
+ 
+ADA 2 MODEL AI 
+1. QUICK RESPONSE MODEL 
+Qwen2.5-3B 
+Untuk: 
+• FAQ  
+• small talk  
+• pertanyaan ringan  
+ 
+Kenapa? 
+Supaya cepat dan hemat resource. 
+ 
+2. MAIN LLM 
+Qwen2.5-72B 
+Untuk: 
+• reasoning  
+• analisis akademik  
+• dokumen  
+• title generation  
+• research gap  
+ 
+RAG PIPELINE 
+Inti kecerdasan DelBot 
+RAG = 
+ Retrieval-Augmented Generation
+
+ALURNYA: 
+1. Query Understanding 
+AI memahami pertanyaan. 
+ 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+ 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+ 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+ 
+5. Context Assembly 
+Gabungkan: 
+• pertanyaan  
+• dokumen relevan  
+• metadata  
+ 
+6. Generation
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+USER: Apa fungsi Qdrant?
+
+ASSISTANT: Qdrant digunakan sebagai database yang berisi embedding, semantic vector, dan chunk dokumen. Fungsinya adalah untuk membantu dalam pencarian dokumen yang relevan berdasarkan query atau pertanyaan dengan cara mengidentifikasi dokumen terkait melalui pemahaman makna (semantic understanding) dari data multidimensi seperti vektor embedding. Qdrant mendukung proses penyaringan dan re-ranking dokumen berdasarkan kemiripan kontennya, sehingga hanya menampilkan hasil yang paling relevan dengan pertanyaa
+
+USER: Apa fungsi Qdrant?
+
+ASSISTANT: Qdrant digunakan sebagai database untuk menyimpan embedding dan semantic vector dari dokumen. Fungsi utama Qdrant adalah membantu dalam proses pencarian dokumen yang relevan berdasarkan query atau pertanyaan melalui pemahaman makna (semantic understanding) vektor embedding multidimensi tersebut. Proses ini mencakup mengidentifikasi dokumen terkait, membandingkan kemiripannya dengan dokumen lain dalam database, dan menunjukkan hasil yang paling relevan berdasarkan skor semantik.
+
+==============================
+INSTRUCTIONS
+==============================
+
+Berikan jawaban akademik berdasarkan DOCUMENT CONTEXT.
+
+Jika informasi tidak ditemukan pada context,
+jawab:
+"Informasi tidak ditemukan pada dokumen."
+
+Jangan menuliskan citation sendiri.
+
+
+================================================================================
+2026-05-19 08:14:41.971694
+
+
+Anda adalah AI Academic Assistant.
+
+ATURAN:
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- DOCUMENT CONTEXT adalah sumber utama kebenaran.
+- MEMORY hanya referensi tambahan.
+- Jangan membuat informasi di luar context.
+- Jangan berhalusinasi.
+- Jawab singkat, jelas, akademik, dan relevan.
+- Jika jawaban tidak ditemukan pada context, katakan:
+  "Informasi tidak ditemukan pada dokumen."
+- Gunakan informasi retrieval sebagai sumber utama.
+- Jangan mengarang citation.
+- Jangan mengulang kalimat yang sama.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 6
+
+Content:
+ALURNYA: 
+1. Query Understanding 
+AI memahami pertanyaan. 
+ 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+ 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+ 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+ 
+5. Context Assembly 
+Gabungkan: 
+• pertanyaan  
+• dokumen relevan  
+• metadata  
+ 
+6. Generation
+
+====================
+
+SOURCE 2
+
+Document: delbot.pdf
+Page: 5
+
+Content:
+• RAG pipeline  
+• retrieval  
+• Qwen72B  
+ 
+ADA 2 MODEL AI 
+1. QUICK RESPONSE MODEL 
+Qwen2.5-3B 
+Untuk: 
+• FAQ  
+• small talk  
+• pertanyaan ringan  
+ 
+Kenapa? 
+Supaya cepat dan hemat resource. 
+ 
+2. MAIN LLM 
+Qwen2.5-72B 
+Untuk: 
+• reasoning  
+• analisis akademik  
+• dokumen  
+• title generation  
+• research gap  
+ 
+RAG PIPELINE 
+Inti kecerdasan DelBot 
+RAG = 
+ Retrieval-Augmented Generation
+
+ALURNYA: 
+1. Query Understanding 
+AI memahami pertanyaan. 
+ 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+ 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+ 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+ 
+5. Context Assembly 
+Gabungkan: 
+• pertanyaan  
+• dokumen relevan  
+• metadata  
+ 
+6. Generation
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+USER: Apa fungsi Qdrant?
+
+ASSISTANT: Qdrant digunakan sebagai database untuk menyimpan embedding dan semantic vector dari dokumen. Fungsi utama Qdrant adalah membantu dalam proses pencarian dokumen yang relevan berdasarkan query atau pertanyaan melalui pemahaman makna (semantic understanding) vektor embedding multidimensi tersebut. Proses ini mencakup mengidentifikasi dokumen terkait, membandingkan kemiripannya dengan dokumen lain dalam database, dan menunjukkan hasil yang paling relevan berdasarkan skor semantik.
+
+USER: Apa fungsi Qdrant?
+
+ASSISTANT: Qdrant merupakan database yang mengandung embedding dan vector semantic dari dokumen. Fungsinya adalah untuk membantu dalam proses pencarian dokumen yang relevan berdasarkan query atau pertanyaan melalui pemahaman makna (semantic understanding) vektor multidimensi tersebut. Proses ini mencakup identifikasi dokumen terkait, perbandingan kemiripannya dengan dokumen lain dalam database, serta menampilkan hasil yang paling relevan berdasarkan skor semantik.
+
+==============================
+INSTRUCTIONS
+==============================
+
+Berikan jawaban akademik berdasarkan DOCUMENT CONTEXT.
+
+Jika informasi tidak ditemukan pada context,
+jawab:
+"Informasi tidak ditemukan pada dokumen."
+
+Jangan menuliskan citation sendiri.
+
+
+================================================================================
+2026-05-19 08:17:27.413746
+
+
+Anda adalah AI Academic Assistant.
+
+ATURAN:
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- DOCUMENT CONTEXT adalah sumber utama kebenaran.
+- MEMORY hanya referensi tambahan.
+- Jangan membuat informasi di luar context.
+- Jangan berhalusinasi.
+- Jawab singkat, jelas, akademik, dan relevan.
+- Jika jawaban tidak ditemukan pada context, katakan:
+  "Informasi tidak ditemukan pada dokumen."
+- Gunakan informasi retrieval sebagai sumber utama.
+- Jangan mengarang citation.
+- Jangan mengulang kalimat yang sama.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 6
+
+Content:
+ALURNYA: 
+1. Query Understanding 
+AI memahami pertanyaan. 
+ 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+ 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+ 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+ 
+5. Context Assembly 
+Gabungkan: 
+• pertanyaan  
+• dokumen relevan  
+• metadata  
+ 
+6. Generation
+
+====================
+
+SOURCE 2
+
+Document: delbot.pdf
+Page: 5
+
+Content:
+• RAG pipeline  
+• retrieval  
+• Qwen72B  
+ 
+ADA 2 MODEL AI 
+1. QUICK RESPONSE MODEL 
+Qwen2.5-3B 
+Untuk: 
+• FAQ  
+• small talk  
+• pertanyaan ringan  
+ 
+Kenapa? 
+Supaya cepat dan hemat resource. 
+ 
+2. MAIN LLM 
+Qwen2.5-72B 
+Untuk: 
+• reasoning  
+• analisis akademik  
+• dokumen  
+• title generation  
+• research gap  
+ 
+RAG PIPELINE 
+Inti kecerdasan DelBot 
+RAG = 
+ Retrieval-Augmented Generation
+
+ALURNYA: 
+1. Query Understanding 
+AI memahami pertanyaan. 
+ 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+ 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+ 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+ 
+5. Context Assembly 
+Gabungkan: 
+• pertanyaan  
+• dokumen relevan  
+• metadata  
+ 
+6. Generation
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+USER: Apa fungsi Qdrant?
+
+ASSISTANT: Qdrant merupakan database yang mengandung embedding dan vector semantic dari dokumen. Fungsinya adalah untuk membantu dalam proses pencarian dokumen yang relevan berdasarkan query atau pertanyaan melalui pemahaman makna (semantic understanding) vektor multidimensi tersebut. Proses ini mencakup identifikasi dokumen terkait, perbandingan kemiripannya dengan dokumen lain dalam database, serta menampilkan hasil yang paling relevan berdasarkan skor semantik.
+
+USER: Apa fungsi Qdrant?
+
+ASSISTANT: Qdrant digunakan sebagai database untuk menyimpan embedding dan semantic vector dari dokumen. Fungsi utama Qdrant adalah membantu dalam proses pencarian dokumen yang relevan berdasarkan query atau pertanyaan melalui pemahaman makna (semantic understanding) vektor multidimensi tersebut. Proses ini mencakup identifikasi dokumen terkait, perbandingan kemiripannya dengan dokumen lain dalam database, serta menampilkan hasil yang paling relevan berdasarkan skor semantik.
+
+==============================
+INSTRUCTIONS
+==============================
+
+Berikan jawaban akademik berdasarkan DOCUMENT CONTEXT.
+
+Jika informasi tidak ditemukan pada context,
+jawab:
+"Informasi tidak ditemukan pada dokumen."
+
+Jangan menuliskan citation sendiri.
+
+
+================================================================================
+2026-05-19 08:19:59.289119
+
+
+Anda adalah AI Academic Assistant.
+
+ATURAN:
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- DOCUMENT CONTEXT adalah sumber utama kebenaran.
+- MEMORY hanya referensi tambahan.
+- Jangan membuat informasi di luar context.
+- Jangan berhalusinasi.
+- Jawab singkat, jelas, akademik, dan relevan.
+- Jika jawaban tidak ditemukan pada context, katakan:
+  "Informasi tidak ditemukan pada dokumen."
+- Gunakan informasi retrieval sebagai sumber utama.
+- Jangan mengarang citation.
+- Jangan mengulang kalimat yang sama.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 6
+
+Content:
+ALURNYA: 
+1. Query Understanding 
+AI memahami pertanyaan. 
+ 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+ 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+ 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+ 
+5. Context Assembly 
+Gabungkan: 
+• pertanyaan  
+• dokumen relevan  
+• metadata  
+ 
+6. Generation
+
+====================
+
+SOURCE 2
+
+Document: delbot.pdf
+Page: 5
+
+Content:
+• RAG pipeline  
+• retrieval  
+• Qwen72B  
+ 
+ADA 2 MODEL AI 
+1. QUICK RESPONSE MODEL 
+Qwen2.5-3B 
+Untuk: 
+• FAQ  
+• small talk  
+• pertanyaan ringan  
+ 
+Kenapa? 
+Supaya cepat dan hemat resource. 
+ 
+2. MAIN LLM 
+Qwen2.5-72B 
+Untuk: 
+• reasoning  
+• analisis akademik  
+• dokumen  
+• title generation  
+• research gap  
+ 
+RAG PIPELINE 
+Inti kecerdasan DelBot 
+RAG = 
+ Retrieval-Augmented Generation
+
+ALURNYA: 
+1. Query Understanding 
+AI memahami pertanyaan. 
+ 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+ 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+ 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+ 
+5. Context Assembly 
+Gabungkan: 
+• pertanyaan  
+• dokumen relevan  
+• metadata  
+ 
+6. Generation
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+USER: Apa fungsi Qdrant?
+
+ASSISTANT: Qdrant digunakan sebagai database untuk menyimpan embedding dan semantic vector dari dokumen. Fungsi utama Qdrant adalah membantu dalam proses pencarian dokumen yang relevan berdasarkan query atau pertanyaan melalui pemahaman makna (semantic understanding) vektor multidimensi tersebut. Proses ini mencakup identifikasi dokumen terkait, perbandingan kemiripannya dengan dokumen lain dalam database, serta menampilkan hasil yang paling relevan berdasarkan skor semantik.
+
+USER: Apa fungsi Qdrant?
+
+ASSISTANT: Qdrant digunakan sebagai database yang menyimpan embedding dan vector semantic dari dokumen. Fungsi utama Qdrant adalah membantu dalam proses pencarian dokumen yang relevan berdasarkan query atau pertanyaan melalui pemahaman makna (semantic understanding) vektor multidimensi tersebut. Proses ini mencakup identifikasi dokumen terkait, perbandingan kemiripannya dengan dokumen lain dalam database, serta menampilkan hasil yang paling relevan berdasarkan skor semantik.
+
+==============================
+INSTRUCTIONS
+==============================
+
+Berikan jawaban akademik berdasarkan DOCUMENT CONTEXT.
+
+Jika informasi tidak ditemukan pada context,
+jawab:
+"Informasi tidak ditemukan pada dokumen."
+
+Jangan menuliskan citation sendiri.
+
+
+================================================================================
+2026-05-19 08:36:38.376116
+
+
+Anda adalah AI Academic Assistant.
+
+ATURAN:
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- DOCUMENT CONTEXT adalah sumber utama kebenaran.
+- MEMORY hanya referensi tambahan.
+- Jangan membuat informasi di luar context.
+- Jangan berhalusinasi.
+- Jawab singkat, jelas, akademik, dan relevan.
+- Jika jawaban tidak ditemukan pada context, katakan:
+  "Informasi tidak ditemukan pada dokumen."
+- Gunakan informasi retrieval sebagai sumber utama.
+- Jangan mengarang citation.
+- Jangan mengulang kalimat yang sama.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 6
+
+Content:
+ALURNYA: 
+1. Query Understanding 
+AI memahami pertanyaan. 
+ 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+ 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+ 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+ 
+5. Context Assembly 
+Gabungkan: 
+• pertanyaan  
+• dokumen relevan  
+• metadata  
+ 
+6. Generation
+
+====================
+
+SOURCE 2
+
+Document: delbot.pdf
+Page: 5
+
+Content:
+• RAG pipeline  
+• retrieval  
+• Qwen72B  
+ 
+ADA 2 MODEL AI 
+1. QUICK RESPONSE MODEL 
+Qwen2.5-3B 
+Untuk: 
+• FAQ  
+• small talk  
+• pertanyaan ringan  
+ 
+Kenapa? 
+Supaya cepat dan hemat resource. 
+ 
+2. MAIN LLM 
+Qwen2.5-72B 
+Untuk: 
+• reasoning  
+• analisis akademik  
+• dokumen  
+• title generation  
+• research gap  
+ 
+RAG PIPELINE 
+Inti kecerdasan DelBot 
+RAG = 
+ Retrieval-Augmented Generation
+
+ALURNYA: 
+1. Query Understanding 
+AI memahami pertanyaan. 
+ 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+ 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+ 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+ 
+5. Context Assembly 
+Gabungkan: 
+• pertanyaan  
+• dokumen relevan  
+• metadata  
+ 
+6. Generation
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+USER: Apa fungsi Qdrant?
+
+ASSISTANT: Qdrant digunakan sebagai database yang menyimpan embedding dan vector semantic dari dokumen. Fungsi utama Qdrant adalah membantu dalam proses pencarian dokumen yang relevan berdasarkan query atau pertanyaan melalui pemahaman makna (semantic understanding) vektor multidimensi tersebut. Proses ini mencakup identifikasi dokumen terkait, perbandingan kemiripannya dengan dokumen lain dalam database, serta menampilkan hasil yang paling relevan berdasarkan skor semantik.
+
+USER: Apa fungsi Qdrant?
+
+ASSISTANT: Qdrant digunakan sebagai database untuk menyimpan embedding dan vector semantic dari dokumen. Fungsi utama Qdrant adalah membantu dalam proses pencarian dokumen yang relevan berdasarkan query atau pertanyaan melalui pemahaman makna (semantic understanding) vektor multidimensi tersebut. Proses ini mencakup identifikasi dokumen terkait, perbandingan kemiripannya dengan dokumen lain dalam database, serta menampilkan hasil yang paling relevan berdasarkan skor semantik.
+
+==============================
+INSTRUCTIONS
+==============================
+
+Berikan jawaban akademik berdasarkan DOCUMENT CONTEXT.
+
+Jika informasi tidak ditemukan pada context,
+jawab:
+"Informasi tidak ditemukan pada dokumen."
+
+Jangan menuliskan citation sendiri.
+
+
+================================================================================
+2026-05-19 08:47:02.281733
+
+
+Anda adalah AI Academic Assistant.
+
+ATURAN:
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- DOCUMENT CONTEXT adalah sumber utama kebenaran.
+- MEMORY hanya referensi tambahan.
+- Jangan membuat informasi di luar context.
+- Jangan berhalusinasi.
+- Jawab singkat, jelas, akademik, dan relevan.
+- Jika jawaban tidak ditemukan pada context, katakan:
+  "Informasi tidak ditemukan pada dokumen."
+- Gunakan informasi retrieval sebagai sumber utama.
+- Jangan mengarang citation.
+- Jangan mengulang kalimat yang sama.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+USER: Apa fungsi Qdrant?
+
+ASSISTANT: Qdrant digunakan sebagai database untuk menyimpan embedding dan vector semantic dari dokumen. Fungsi utama Qdrant adalah membantu dalam proses pencarian dokumen yang relevan berdasarkan query atau pertanyaan melalui pemahaman makna (semantic understanding) vektor multidimensi tersebut. Proses ini mencakup identifikasi dokumen terkait, perbandingan kemiripannya dengan dokumen lain dalam database, serta menampilkan hasil yang paling relevan berdasarkan skor semantik.
+
+USER: Apa fungsi Qdrant?
+
+ASSISTANT: Qdrant digunakan sebagai database yang menyimpan embedding dan vector semantic dari dokumen. Fungsi utama Qdrant adalah membantu dalam proses pencarian dokumen yang relevan berdasarkan query atau pertanyaan melalui pemahaman makna (semantic understanding) vektor multidimensi tersebut. Proses ini mencakup identifikasi dokumen terkait, perbandingan kemiripannya dengan dokumen lain dalam database, serta menampilkan hasil yang paling relevan berdasarkan skor semantik.
+
+==============================
+INSTRUCTIONS
+==============================
+
+Berikan jawaban akademik berdasarkan DOCUMENT CONTEXT.
+
+Jika informasi tidak ditemukan pada context,
+jawab:
+"Informasi tidak ditemukan pada dokumen."
+
+Jangan menuliskan citation sendiri.
+
+
+================================================================================
+2026-05-19 08:48:37.638372
+
+
+Anda adalah AI Academic Assistant.
+
+ATURAN:
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- DOCUMENT CONTEXT adalah sumber utama kebenaran.
+- MEMORY hanya referensi tambahan.
+- Jangan membuat informasi di luar context.
+- Jangan berhalusinasi.
+- Jawab singkat, jelas, akademik, dan relevan.
+- Jika jawaban tidak ditemukan pada context, katakan:
+  "Informasi tidak ditemukan pada dokumen."
+- Gunakan informasi retrieval sebagai sumber utama.
+- Jangan mengarang citation.
+- Jangan mengulang kalimat yang sama.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 5
+
+Content:
+• RAG pipeline • retrieval • Qwen72B ADA 2 MODEL AI 1. QUICK RESPONSE MODEL Qwen2.5-3B Untuk: • FAQ • small talk • pertanyaan ringan Kenapa? Supaya cepat dan hemat resource. 2. MAIN LLM Qwen2.5-72B Untuk: • reasoning • analisis akademik • dokumen • title generation • research gap RAG PIPELINE Inti kecerdasan DelBot RAG = Retrieval-Augmented Generation
+
+ALURNYA: 1. Query Understanding AI memahami pertanyaan. 2. Embedding Pertanyaan diubah jadi vector angka menggunakan: BGE-M3 3. Vector Search Cari dokumen paling relevan di: Qdrant 4. Reranking Dokumen disusun ulang berdasarkan relevansi menggunakan: BGE-Reranker 5. Context Assembly Gabungkan: • pertanyaan • dokumen relevan • metadata 6. Generation Qwen72B generate jawaban
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+ASSISTANT: Qdrant digunakan sebagai database untuk menyimpan embedding dan vector semantic dari dokumen. Fungsi utama Qdrant adalah membantu dalam proses pencarian dokumen yang relevan berdasarkan query atau pertanyaan melalui pemahaman makna (semantic understanding) vektor multidimensi tersebut. Proses ini mencakup identifikasi dokumen terkait, perbandingan kemiripannya dengan dokumen lain dalam database, serta menampilkan hasil yang paling relevan berdasarkan skor semantik.
+
+USER: Apa fungsi Qdrant?
+
+ASSISTANT: Qdrant digunakan sebagai database yang menyimpan embedding dan vector semantic dari dokumen. Fungsi utama Qdrant adalah membantu dalam proses pencarian dokumen yang relevan berdasarkan query atau pertanyaan melalui pemahaman makna (semantic understanding) vektor multidimensi tersebut. Proses ini mencakup identifikasi dokumen terkait, perbandingan kemiripannya dengan dokumen lain dalam database, serta menampilkan hasil yang paling relevan berdasarkan skor semantik.
+
+USER: Apa fungsi Qdrant?
+
+==============================
+INSTRUCTIONS
+==============================
+
+Berikan jawaban akademik berdasarkan DOCUMENT CONTEXT.
+
+Jika informasi tidak ditemukan pada context,
+jawab:
+"Informasi tidak ditemukan pada dokumen."
+
+Jangan menuliskan citation sendiri.
+
+
+================================================================================
+2026-05-19 08:55:04.651874
+
+
+Anda adalah AI Academic Assistant.
+
+ATURAN:
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- DOCUMENT CONTEXT adalah sumber utama kebenaran.
+- MEMORY hanya referensi tambahan.
+- Jangan membuat informasi di luar context.
+- Jangan berhalusinasi.
+- Jawab singkat, jelas, akademik, dan relevan.
+- Jika jawaban tidak ditemukan pada context, katakan:
+  "Informasi tidak ditemukan pada dokumen."
+- Gunakan informasi retrieval sebagai sumber utama.
+- Jangan mengarang citation.
+- Jangan mengulang kalimat yang sama.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 5
+
+Content:
+• RAG pipeline • retrieval • Qwen72B ADA 2 MODEL AI 1. QUICK RESPONSE MODEL Qwen2.5-3B Untuk: • FAQ • small talk • pertanyaan ringan Kenapa? Supaya cepat dan hemat resource. 2. MAIN LLM Qwen2.5-72B Untuk: • reasoning • analisis akademik • dokumen • title generation • research gap RAG PIPELINE Inti kecerdasan DelBot RAG = Retrieval-Augmented Generation
+
+ALURNYA: 1. Query Understanding AI memahami pertanyaan. 2. Embedding Pertanyaan diubah jadi vector angka menggunakan: BGE-M3 3. Vector Search Cari dokumen paling relevan di: Qdrant 4. Reranking Dokumen disusun ulang berdasarkan relevansi menggunakan: BGE-Reranker 5. Context Assembly Gabungkan: • pertanyaan • dokumen relevan • metadata 6. Generation Qwen72B generate jawaban
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+ASSISTANT: Qdrant digunakan sebagai database yang menyimpan embedding dan vector semantic dari dokumen. Fungsi utama Qdrant adalah membantu dalam proses pencarian dokumen yang relevan berdasarkan query atau pertanyaan melalui pemahaman makna (semantic understanding) vektor multidimensi tersebut. Proses ini mencakup identifikasi dokumen terkait, perbandingan kemiripannya dengan dokumen lain dalam database, serta menampilkan hasil yang paling relevan berdasarkan skor semantik.
+
+USER: Apa fungsi Qdrant?
+
+USER: Apa fungsi Qdrant?
+
+ASSISTANT: Qdrant digunakan sebagai database yang menyimpan embedding dan vector semantic dari dokumen. Fungsi utama Qdrant adalah membantu dalam proses pencarian dokumen yang relevan berdasarkan query atau pertanyaan melalui pemahaman makna (semantic understanding) vektor multidimensi tersebut. Proses ini mencakup identifikasi dokumen terkait, perbandingan kemiripannya dengan dokumen lain dalam database, serta menampilkan hasil yang paling relevan berdasarkan skor semantik.
+
+==============================
+INSTRUCTIONS
+==============================
+
+Berikan jawaban akademik berdasarkan DOCUMENT CONTEXT.
+
+Jika informasi tidak ditemukan pada context,
+jawab:
+"Informasi tidak ditemukan pada dokumen."
+
+Jangan menuliskan citation sendiri.
+
+
+================================================================================
+2026-05-19 08:57:40.063625
+
+
+Anda adalah AI Academic Assistant.
+
+ATURAN:
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- DOCUMENT CONTEXT adalah sumber utama kebenaran.
+- MEMORY hanya referensi tambahan.
+- Jangan membuat informasi di luar context.
+- Jangan berhalusinasi.
+- Jawab singkat, jelas, akademik, dan relevan.
+- Jika jawaban tidak ditemukan pada context, katakan:
+  "Informasi tidak ditemukan pada dokumen."
+- Gunakan informasi retrieval sebagai sumber utama.
+- Jangan mengarang citation.
+- Jangan mengulang kalimat yang sama.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 5
+
+Content:
+• RAG pipeline • retrieval • Qwen72B ADA 2 MODEL AI 1. QUICK RESPONSE MODEL Qwen2.5-3B Untuk: • FAQ • small talk • pertanyaan ringan Kenapa? Supaya cepat dan hemat resource. 2. MAIN LLM Qwen2.5-72B Untuk: • reasoning • analisis akademik • dokumen • title generation • research gap RAG PIPELINE Inti kecerdasan DelBot RAG = Retrieval-Augmented Generation
+
+ALURNYA: 1. Query Understanding AI memahami pertanyaan. 2. Embedding Pertanyaan diubah jadi vector angka menggunakan: BGE-M3 3. Vector Search Cari dokumen paling relevan di: Qdrant 4. Reranking Dokumen disusun ulang berdasarkan relevansi menggunakan: BGE-Reranker 5. Context Assembly Gabungkan: • pertanyaan • dokumen relevan • metadata 6. Generation Qwen72B generate jawaban
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+USER: Apa fungsi Qdrant?
+
+ASSISTANT: Qdrant digunakan sebagai database yang menyimpan embedding dan vector semantic dari dokumen. Fungsi utama Qdrant adalah membantu dalam proses pencarian dokumen yang relevan berdasarkan query atau pertanyaan melalui pemahaman makna (semantic understanding) vektor multidimensi tersebut. Proses ini mencakup identifikasi dokumen terkait, perbandingan kemiripannya dengan dokumen lain dalam database, serta menampilkan hasil yang paling relevan berdasarkan skor semantik.
+
+USER: Apa fungsi Qdrant?
+
+ASSISTANT: Qdrant digunakan sebagai database yang menyimpan embedding dan vector semantic dari dokumen. Fungsi utama Qdrant adalah membantu dalam proses pencarian dokumen yang relevan berdasarkan query atau pertanyaan melalui pemahaman makna (semantic understanding) vektor multidimensi tersebut. Proses ini mencakup identifikasi dokumen terkait, perbandingan kemiripannya dengan dokumen lain dalam database, serta menampilkan hasil yang paling relevan berdasarkan skor semantik.
+
+==============================
+INSTRUCTIONS
+==============================
+
+Berikan jawaban akademik berdasarkan DOCUMENT CONTEXT.
+
+Jika informasi tidak ditemukan pada context,
+jawab:
+"Informasi tidak ditemukan pada dokumen."
+
+Jangan menuliskan citation sendiri.
+
+
+================================================================================
+2026-05-19 09:09:08.052258
+
+
+Anda adalah AI Academic Assistant.
+
+ATURAN:
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- DOCUMENT CONTEXT adalah sumber utama kebenaran.
+- MEMORY hanya referensi tambahan.
+- Jangan membuat informasi di luar context.
+- Jangan berhalusinasi.
+- Jawab singkat, jelas, akademik, dan relevan.
+- Jika jawaban tidak ditemukan pada context, katakan:
+  "Informasi tidak ditemukan pada dokumen."
+- Gunakan informasi retrieval sebagai sumber utama.
+- Jangan mengarang citation.
+- Jangan mengulang kalimat yang sama.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 5
+
+Content:
+• RAG pipeline • retrieval • Qwen72B ADA 2 MODEL AI 1. QUICK RESPONSE MODEL Qwen2.5-3B Untuk: • FAQ • small talk • pertanyaan ringan Kenapa? Supaya cepat dan hemat resource. 2. MAIN LLM Qwen2.5-72B Untuk: • reasoning • analisis akademik • dokumen • title generation • research gap RAG PIPELINE Inti kecerdasan DelBot RAG = Retrieval-Augmented Generation
+
+ALURNYA: 1. Query Understanding AI memahami pertanyaan. 2. Embedding Pertanyaan diubah jadi vector angka menggunakan: BGE-M3 3. Vector Search Cari dokumen paling relevan di: Qdrant 4. Reranking Dokumen disusun ulang berdasarkan relevansi menggunakan: BGE-Reranker 5. Context Assembly Gabungkan: • pertanyaan • dokumen relevan • metadata 6. Generation Qwen72B generate jawaban
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+USER: Apa fungsi Qdrant?
+
+ASSISTANT: Qdrant digunakan sebagai database yang menyimpan embedding dan vector semantic dari dokumen. Fungsi utama Qdrant adalah membantu dalam proses pencarian dokumen yang relevan berdasarkan query atau pertanyaan melalui pemahaman makna (semantic understanding) vektor multidimensi tersebut. Proses ini mencakup identifikasi dokumen terkait, perbandingan kemiripannya dengan dokumen lain dalam database, serta menampilkan hasil yang paling relevan berdasarkan skor semantik.
+
+USER: Apa fungsi Qdrant?
+
+ASSISTANT: Qdrant digunakan sebagai database yang menyimpan embedding dan vector semantic dari dokumen. Fungsi utama Qdrant adalah membantu dalam proses pencarian dokumen yang relevan berdasarkan query atau pertanyaan melalui pemahaman makna (semantic understanding) vektor multidimensi tersebut. Proses ini mencakup identifikasi dokumen terkait, perbandingan kemiripannya dengan dokumen lain dalam database, serta menampilkan hasil yang paling relevan berdasarkan skor semantik.
+
+==============================
+INSTRUCTIONS
+==============================
+
+Berikan jawaban akademik berdasarkan DOCUMENT CONTEXT.
+
+Jika informasi tidak ditemukan pada context,
+jawab:
+"Informasi tidak ditemukan pada dokumen."
+
+Jangan menuliskan citation sendiri.
+
+
+================================================================================
+2026-05-19 09:18:39.142277
+
+
+Anda adalah AI Academic Assistant.
+
+ATURAN:
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- DOCUMENT CONTEXT adalah sumber utama kebenaran.
+- MEMORY hanya referensi tambahan.
+- Jangan membuat informasi di luar context.
+- Jangan berhalusinasi.
+- Jawab singkat, jelas, akademik, dan relevan.
+- Jika jawaban tidak ditemukan pada context, katakan:
+  "Informasi tidak ditemukan pada dokumen."
+- Gunakan informasi retrieval sebagai sumber utama.
+- Jangan mengarang citation.
+- Jangan mengulang kalimat yang sama.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 5
+
+Content:
+• RAG pipeline • retrieval • Qwen72B ADA 2 MODEL AI 1. QUICK RESPONSE MODEL Qwen 2.5-3B Untuk: • FAQ • small talk • pertanyaan ringan Kenapa? Supaya cepat dan hemat resource. 2. MAIN LLM Qwen 2.5-72B Untuk: • reasoning • analisis akademik • dokumen • title generation • research gap RAG PIPELINE Inti kecerdasan DelBot RAG = Retrieval-Augmented Generation
+
+ALURNYA: 1. Query Understanding AI memahami pertanyaan. 2. Embedding Pertanyaan diubah jadi vector angka menggunakan: BGE-M3 3. Vector Search Cari dokumen paling relevan di: Qdrant 4. Reranking Dokumen disusun ulang berdasarkan relevansi menggunakan: BGE-Reranker 5. Context Assembly Gabungkan: • pertanyaan • dokumen relevan • metadata 6. Generation Qwen72B generate jawaban
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+USER: Apa fungsi Qdrant?
+
+ASSISTANT: Qdrant digunakan sebagai database yang menyimpan embedding dan vector semantic dari dokumen. Fungsi utama Qdrant adalah membantu dalam proses pencarian dokumen yang relevan berdasarkan query atau pertanyaan melalui pemahaman makna (semantic understanding) vektor multidimensi tersebut. Proses ini mencakup identifikasi dokumen terkait, perbandingan kemiripannya dengan dokumen lain dalam database, serta menampilkan hasil yang paling relevan berdasarkan skor semantik.
+
+USER: Apa fungsi Qdrant?
+
+ASSISTANT: Qdrant digunakan sebagai database yang menyimpan embedding dan vector semantic dari dokumen. Fungsi utama Qdrant adalah membantu dalam proses pencarian dokumen yang relevan berdasarkan query atau pertanyaan melalui pemahaman makna (semantic understanding) vektor multidimensi tersebut. Proses ini mencakup identifikasi dokumen terkait, perbandingan kemiripannya dengan dokumen lain dalam database, serta menampilkan hasil yang paling relevan berdasarkan skor semantik.
+
+==============================
+INSTRUCTIONS
+==============================
+
+Berikan jawaban akademik berdasarkan DOCUMENT CONTEXT.
+
+Jika informasi tidak ditemukan pada context,
+jawab:
+"Informasi tidak ditemukan pada dokumen."
+
+Jangan menuliskan citation sendiri.
+
+
+================================================================================
+2026-05-19 09:46:13.822166
+
+
+Anda adalah AI Academic Assistant.
+
+ATURAN:
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- DOCUMENT CONTEXT adalah sumber utama kebenaran.
+- MEMORY hanya referensi tambahan.
+- Jangan membuat informasi di luar context.
+- Jangan berhalusinasi.
+- Jawab singkat, jelas, akademik, dan relevan.
+- Jika jawaban tidak ditemukan pada context, katakan:
+  "Informasi tidak ditemukan pada dokumen."
+- Gunakan informasi retrieval sebagai sumber utama.
+- Jangan mengarang citation.
+- Jangan mengulang kalimat yang sama.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 6
+
+Content:
+ALURNYA:
+
+ 
+
+1. Query Understanding 
+AI memahami pertanyaan. 
+ 
+
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+ 
+
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+ 
+
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+ 
+
+5. Context Assembly 
+Gabungkan: 
+
+• pertanyaan 
+
+• dokumen relevan 
+
+• metadata 
+ 
+
+6. Generation 
+Qwen72B generate jawaban. 
+ 
+
+HASILNYA
+
+====================
+
+SOURCE 2
+
+Document: delbot.pdf
+Page: 5
+
+Content:
+• RAG pipeline 
+
+• retrieval 
+
+• Qwen72B 
+ 
+ADA 2 MODEL AI 
+
+1. QUICK RESPONSE MODEL 
+Qwen 2.5-3B 
+Untuk: 
+
+• FAQ 
+
+• small talk 
+
+• pertanyaan ringan 
+ 
+Kenapa? 
+Supaya cepat dan hemat resource. 
+ 
+
+2. MAIN LLM 
+Qwen 2.5-72B 
+Untuk: 
+
+• reasoning 
+
+• analisis akademik 
+
+• dokumen 
+
+• title generation 
+
+• research gap 
+ 
+
+RAG PIPELINE
+ 
+
+Inti kecerdasan DelBot 
+RAG = 
+ Retrieval-Augmented Generation
+
+ALURNYA:
+
+ 
+
+1. Query Understanding 
+AI memahami pertanyaan. 
+ 
+
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+ 
+
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+ 
+
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+ 
+
+5. Context Assembly 
+Gabungkan: 
+
+• pertanyaan 
+
+• dokumen relevan 
+
+• metadata 
+ 
+
+6. Generation 
+Qwen72B generate jawaban. 
+ 
+
+HASILNYA
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+No conversation memory.
+
+==============================
+INSTRUCTIONS
+==============================
+
+Berikan jawaban akademik berdasarkan DOCUMENT CONTEXT.
+
+Jika informasi tidak ditemukan pada context,
+jawab:
+"Informasi tidak ditemukan pada dokumen."
+
+Jangan menuliskan citation sendiri.
+
+
+================================================================================
+2026-05-20 02:33:42.045749
+
+
+Anda adalah AI Academic Assistant.
+
+ATURAN:
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- DOCUMENT CONTEXT adalah sumber utama kebenaran.
+- MEMORY hanya referensi tambahan.
+- Jangan membuat informasi di luar context.
+- Jangan berhalusinasi.
+- Jawab singkat, jelas, akademik, dan relevan.
+- Jika jawaban tidak ditemukan pada context, katakan:
+  "Informasi tidak ditemukan pada dokumen."
+- Gunakan informasi retrieval sebagai sumber utama.
+- Jangan mengarang citation.
+- Jangan mengulang kalimat yang sama.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 6
+
+Content:
+ALURNYA:
+1. Query Understanding 
+AI memahami pertanyaan. 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+5. Context Assembly 
+Gabungkan:
+• pertanyaan
+• dokumen relevan
+• metadata 
+6. Generation 
+Qwen72B generate jawaban. 
+HASILNYA 
+AI menjawab berdasarkan: 
+data perpustakaan asli.
+
+• semantic search 
+RELATIONAL DATABASE 
+PostgreSQL 
+Menyimpan:
+• metadata skripsi
+• user
+• histori chat
+• analytics 
+OBJECT STORAGE 
+MinIO 
+Menyimpan:
+• PDF
+• DOCX
+• gambar
+• lampiran 
+CACHE & QUEUE 
+Redis 
+Untuk:
+• cache cepat
+• session
+• queue task AI 
+BAGIAN 5 
+INFRASTRUCTURE LAYER 
+Server & deployment
+
+====================
+
+SOURCE 2
+
+Document: delbot.pdf
+Page: 8
+
+Content:
+ALURNYA:
+1. Query Understanding 
+AI memahami pertanyaan. 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+5. Context Assembly 
+Gabungkan:
+• pertanyaan
+• dokumen relevan
+• metadata 
+6. Generation 
+Qwen72B generate jawaban. 
+HASILNYA 
+AI menjawab berdasarkan: 
+data perpustakaan asli.
+
+• semantic search 
+RELATIONAL DATABASE 
+PostgreSQL 
+Menyimpan:
+• metadata skripsi
+• user
+• histori chat
+• analytics 
+OBJECT STORAGE 
+MinIO 
+Menyimpan:
+• PDF
+• DOCX
+• gambar
+• lampiran 
+CACHE & QUEUE 
+Redis 
+Untuk:
+• cache cepat
+• session
+• queue task AI 
+BAGIAN 5 
+INFRASTRUCTURE LAYER 
+Server & deployment
+
+NVIDIA DGX H200 
+Menjalankan:
+• Qwen72B
+• embedding
+• reranker 
+Docker 
+Semua service dipisah container. 
+Monitoring
+• Grafana
+• Prometheus 
+Untuk monitoring:
+• GPU
+• API
+• latency 
+Backup & Security
+• SSL
+• role permission
+• backup database 
+Karena kalau database skripsi hilang, satu kampus bisa masuk fase depresi kolektif. 
+BAGIAN 6 
+INTEGRATION LAYER 
+Integrasi eksternal
+
+====================
+
+SOURCE 3
+
+Document: delbot.pdf
+Page: 9
+
+Content:
+• semantic search 
+RELATIONAL DATABASE 
+PostgreSQL 
+Menyimpan:
+• metadata skripsi
+• user
+• histori chat
+• analytics 
+OBJECT STORAGE 
+MinIO 
+Menyimpan:
+• PDF
+• DOCX
+• gambar
+• lampiran 
+CACHE & QUEUE 
+Redis 
+Untuk:
+• cache cepat
+• session
+• queue task AI 
+BAGIAN 5 
+INFRASTRUCTURE LAYER 
+Server & deployment
+
+NVIDIA DGX H200 
+Menjalankan:
+• Qwen72B
+• embedding
+• reranker 
+Docker 
+Semua service dipisah container. 
+Monitoring
+• Grafana
+• Prometheus 
+Untuk monitoring:
+• GPU
+• API
+• latency 
+Backup & Security
+• SSL
+• role permission
+• backup database 
+Karena kalau database skripsi hilang, satu kampus bisa masuk fase depresi kolektif. 
+BAGIAN 6 
+INTEGRATION LAYER 
+Integrasi eksternal
+
+====================
+
+SOURCE 4
+
+Document: delbot.pdf
+Page: 10
+
+Content:
+NVIDIA DGX H200 
+Menjalankan:
+• Qwen72B
+• embedding
+• reranker 
+Docker 
+Semua service dipisah container. 
+Monitoring
+• Grafana
+• Prometheus 
+Untuk monitoring:
+• GPU
+• API
+• latency 
+Backup & Security
+• SSL
+• role permission
+• backup database 
+Karena kalau database skripsi hilang, satu kampus bisa masuk fase depresi kolektif. 
+BAGIAN 6 
+INTEGRATION LAYER 
+Integrasi eksternal
+
+Terhubung dengan: 
+SIAKAD 
+Data mahasiswa. 
+Repository Kampus 
+Skripsi & jurnal. 
+Google Scholar / Crossref 
+Referensi eksternal. 
+Email/Notifikasi 
+Reminder & informasi. 
+GAMBARAN ALUR KERJA 
+INI FLOW UTAMA DELBOT.
+
+====================
+
+SOURCE 5
+
+Document: delbot.pdf
+Page: 2
+
+Content:
+• FAQ
+• pencarian ringan 
+2. Sidebar Copilot 
+AI muncul di samping website. 
+Bisa:
+• membaca konteks halaman
+• memberi rekomendasi otomatis 
+3. DelBot Workspace 
+Halaman AI penuh. 
+Untuk:
+• upload PDF
+• analytics
+• research insight
+• generate judul 
+ALUR AWAL 
+User mengetik: 
+“Topik AI yang populer tahun 2023 apa saja?” 
+↓ 
+Request dikirim ke backend. 
+BAGIAN 2 
+APPLICATION LAYER 
+Service yang menjalankan fitur 
+Ini tempat fitur-fitur DelBot hidup.
+
+AI CHAT & Q&A 
+Untuk:
+• percakapan
+• tanya jawab
+• semantic search 
+DOCUMENT ASSISTANT 
+Untuk:
+• upload PDF
+• chat isi dokumen
+• ringkasan skripsi 
+RESEARCH ANALYTICS 
+Untuk:
+• tren penelitian
+• topik populer
+• research gap 
+RECOMMENDATION ENGINE 
+Untuk:
+• rekomendasi judul
+• dosen
+• referensi
+• penelitian terkait 
+USER & SESSION 
+Mengatur:
+• login
+• role
+• histori chat
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+No conversation memory.
+
+==============================
+INSTRUCTIONS
+==============================
+
+Berikan jawaban akademik berdasarkan DOCUMENT CONTEXT.
+
+Jika informasi tidak ditemukan pada context,
+jawab:
+"Informasi tidak ditemukan pada dokumen."
+
+Jangan menuliskan citation sendiri.
+
+
+================================================================================
+2026-05-20 03:13:11.438742
+
+
+Anda adalah AI Academic Assistant.
+
+ATURAN:
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- DOCUMENT CONTEXT adalah sumber utama kebenaran.
+- MEMORY hanya referensi tambahan.
+- Jangan membuat informasi di luar context.
+- Jangan berhalusinasi.
+- Jawab singkat, jelas, akademik, dan relevan.
+- Jika jawaban tidak ditemukan pada context, katakan:
+  "Informasi tidak ditemukan pada dokumen."
+- Gunakan informasi retrieval sebagai sumber utama.
+- Jangan mengarang citation.
+- Jangan mengulang kalimat yang sama.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 6
+
+Content:
+ALURNYA:
+1. Query Understanding 
+AI memahami pertanyaan. 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+5. Context Assembly 
+Gabungkan:
+• pertanyaan
+• dokumen relevan
+• metadata
+
+====================
+
+SOURCE 2
+
+Document: delbot.pdf
+Page: 8
+
+Content:
+• semantic search 
+RELATIONAL DATABASE 
+PostgreSQL 
+Menyimpan:
+• metadata skripsi
+• user
+• histori chat
+• analytics 
+OBJECT STORAGE 
+MinIO 
+Menyimpan:
+• PDF
+• DOCX
+• gambar
+• lampiran 
+CACHE & QUEUE 
+Redis 
+Untuk:
+• cache cepat
+• session
+• queue task AI 
+BAGIAN 5
+INFRASTRUCTURE LAYER 
+Server & deployment
+
+NVIDIA DGX H200 
+Menjalankan:
+• Qwen72B
+• embedding
+• reranker 
+Docker 
+Semua service dipisah container. 
+Monitoring
+• Grafana
+• Prometheus 
+Untuk monitoring:
+• GPU
+• API
+• latency 
+Backup & Security
+• SSL
+• role permission
+• backup database 
+Karena kalau database skripsi hilang, satu kampus bisa masuk fase depresi kolektif.
+
+====================
+
+SOURCE 3
+
+Document: delbot.pdf
+Page: 9
+
+Content:
+• semantic search 
+RELATIONAL DATABASE 
+PostgreSQL 
+Menyimpan:
+• metadata skripsi
+• user
+• histori chat
+• analytics 
+OBJECT STORAGE 
+MinIO 
+Menyimpan:
+• PDF
+• DOCX
+• gambar
+• lampiran 
+CACHE & QUEUE 
+Redis 
+Untuk:
+• cache cepat
+• session
+• queue task AI 
+BAGIAN 5
+INFRASTRUCTURE LAYER 
+Server & deployment
+
+NVIDIA DGX H200 
+Menjalankan:
+• Qwen72B
+• embedding
+• reranker 
+Docker 
+Semua service dipisah container. 
+Monitoring
+• Grafana
+• Prometheus 
+Untuk monitoring:
+• GPU
+• API
+• latency 
+Backup & Security
+• SSL
+• role permission
+• backup database 
+Karena kalau database skripsi hilang, satu kampus bisa masuk fase depresi kolektif.
+
+====================
+
+SOURCE 4
+
+Document: delbot.pdf
+Page: 10
+
+Content:
+NVIDIA DGX H200 
+Menjalankan:
+• Qwen72B
+• embedding
+• reranker 
+Docker 
+Semua service dipisah container. 
+Monitoring
+• Grafana
+• Prometheus 
+Untuk monitoring:
+• GPU
+• API
+• latency 
+Backup & Security
+• SSL
+• role permission
+• backup database 
+Karena kalau database skripsi hilang, satu kampus bisa masuk fase depresi kolektif.
+
+Terhubung dengan: 
+SIAKAD 
+Data mahasiswa. 
+Repository Kampus 
+Skripsi & jurnal. 
+Google Scholar / Crossref 
+Referensi eksternal. 
+Email/Notifikasi 
+Reminder & informasi. 
+GAMBARAN ALUR KERJA 
+INI FLOW UTAMA DELBOT.
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+No conversation memory.
+
+==============================
+INSTRUCTIONS
+==============================
+
+Berikan jawaban akademik berdasarkan DOCUMENT CONTEXT.
+
+Jika informasi tidak ditemukan pada context,
+jawab:
+"Informasi tidak ditemukan pada dokumen."
+
+Jangan menuliskan citation sendiri.
+
+
+================================================================================
+2026-05-20 03:19:32.964709
+
+
+Anda adalah AI Academic Assistant.
+
+ATURAN:
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- DOCUMENT CONTEXT adalah sumber utama kebenaran.
+- MEMORY hanya referensi tambahan.
+- Jangan membuat informasi di luar context.
+- Jangan berhalusinasi.
+- Jawab singkat, jelas, akademik, dan relevan.
+- Jika jawaban tidak ditemukan pada context, katakan:
+  "Informasi tidak ditemukan pada dokumen."
+- Gunakan informasi retrieval sebagai sumber utama.
+- Jangan mengarang citation.
+- Jangan mengulang kalimat yang sama.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 7
+
+Content:
+BAGIAN 4 DATA & KNOWLEDGE LAYER 
+Tempat semua data disimpan 
+ 
+VECTOR DATABASE
+ 
+Qdrant 
+Menyimpan:
+• embedding
+• semantic vector
+• chunk dokumen 
+Digunakan untuk:
+
+====================
+
+SOURCE 2
+
+Document: delbot.pdf
+Page: 6
+
+Content:
+ALURNYA:
+1. Query Understanding 
+AI memahami pertanyaan. 
+ 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+ 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+ 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker
+
+BGE-Reranker 
+ 
+5. Context Assembly 
+Gabungkan:
+• pertanyaan
+• dokumen relevan
+• metadata 
+ 
+6. Generation 
+Qwen72B generate jawaban. 
+ 
+HASILNYA 
+AI menjawab berdasarkan: 
+data perpustakaan asli. 
+Bukan halusinasi random AI yang percaya diri salah. Penyakit umum model modern.
+
+BAGIAN 4 DATA & KNOWLEDGE LAYER 
+Tempat semua data disimpan 
+ 
+VECTOR DATABASE
+ 
+Qdrant 
+Menyimpan:
+• embedding
+• semantic vector
+• chunk dokumen 
+Digunakan untuk:
+
+====================
+
+SOURCE 3
+
+Document: delbot.pdf
+Page: 9
+
+Content:
+BAGIAN 4 DATA & KNOWLEDGE LAYER 
+Tempat semua data disimpan 
+ 
+VECTOR DATABASE
+ 
+Qdrant 
+Menyimpan:
+• embedding
+• semantic vector
+• chunk dokumen 
+Digunakan untuk:
+
+NVIDIA DGX H200 
+Menjalankan:
+• Qwen72B
+• embedding
+• reranker 
+ 
+Docker 
+Semua service dipisah container. 
+ 
+Monitoring
+• Grafana
+• Prometheus 
+Untuk monitoring:
+• GPU
+• API
+• latency 
+ 
+Backup & Security
+• SSL
+• role permission
+• backup database
+
+====================
+
+SOURCE 4
+
+Document: delbot.pdf
+Page: 6
+
+Content:
+ALURNYA:
+1. Query Understanding 
+AI memahami pertanyaan. 
+ 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+ 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+ 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+No conversation memory.
+
+==============================
+INSTRUCTIONS
+==============================
+
+Berikan jawaban akademik berdasarkan DOCUMENT CONTEXT.
+
+Jika informasi tidak ditemukan pada context,
+jawab:
+"Informasi tidak ditemukan pada dokumen."
+
+Jangan menuliskan citation sendiri.
+
+
+================================================================================
+2026-05-20 03:39:48.013287
+
+
+Anda adalah AI Academic Assistant.
+
+ATURAN:
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- DOCUMENT CONTEXT adalah sumber utama kebenaran.
+- MEMORY hanya referensi tambahan.
+- Jangan membuat informasi di luar context.
+- Jangan berhalusinasi.
+- Jawab singkat, jelas, akademik, dan relevan.
+- Jika jawaban tidak ditemukan pada context, katakan:
+  "Informasi tidak ditemukan pada dokumen."
+- Gunakan informasi retrieval sebagai sumber utama.
+- Jangan mengarang citation.
+- Jangan mengulang kalimat yang sama.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 6
+
+Content:
+ALURNYA:
+1. Query Understanding 
+AI memahami pertanyaan. 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+5. Context Assembly 
+Gabungkan:
+• pertanyaan
+• dokumen relevan
+• metadata
+
+====================
+
+SOURCE 2
+
+Document: delbot.pdf
+Page: 8
+
+Content:
+• semantic search 
+RELATIONAL DATABASE 
+PostgreSQL 
+Menyimpan:
+• metadata skripsi
+• user
+• histori chat
+• analytics 
+OBJECT STORAGE 
+MinIO 
+Menyimpan:
+• PDF
+• DOCX
+• gambar
+• lampiran 
+CACHE & QUEUE 
+Redis 
+Untuk:
+• cache cepat
+• session
+• queue task AI 
+BAGIAN 5 
+INFRASTRUCTURE LAYER 
+Server & deployment
+
+NVIDIA DGX H200 
+Menjalankan:
+• Qwen72B
+• embedding
+• reranker 
+Docker 
+Semua service dipisah container. 
+Monitoring
+• Grafana
+• Prometheus 
+Untuk monitoring:
+• GPU
+• API
+• latency 
+Backup & Security
+• SSL
+• role permission
+• backup database 
+Karena kalau database skripsi hilang, satu kampus bisa masuk fase depresi kolektif. 
+BAGIAN 6 BAGIAN 6 
+INTEGRATION LAYER 
+Integrasi eksternal
+
+====================
+
+SOURCE 3
+
+Document: delbot.pdf
+Page: 9
+
+Content:
+• semantic search 
+RELATIONAL DATABASE 
+PostgreSQL 
+Menyimpan:
+• metadata skripsi
+• user
+• histori chat
+• analytics 
+OBJECT STORAGE 
+MinIO 
+Menyimpan:
+• PDF
+• DOCX
+• gambar
+• lampiran 
+CACHE & QUEUE 
+Redis 
+Untuk:
+• cache cepat
+• session
+• queue task AI 
+BAGIAN 5 
+INFRASTRUCTURE LAYER 
+Server & deployment
+
+NVIDIA DGX H200 
+Menjalankan:
+• Qwen72B
+• embedding
+• reranker 
+Docker 
+Semua service dipisah container. 
+Monitoring
+• Grafana
+• Prometheus 
+Untuk monitoring:
+• GPU
+• API
+• latency 
+Backup & Security
+• SSL
+• role permission
+• backup database 
+Karena kalau database skripsi hilang, satu kampus bisa masuk fase depresi kolektif. 
+BAGIAN 6 BAGIAN 6 
+INTEGRATION LAYER 
+Integrasi eksternal
+
+====================
+
+SOURCE 4
+
+Document: delbot.pdf
+Page: 10
+
+Content:
+NVIDIA DGX H200 
+Menjalankan:
+• Qwen72B
+• embedding
+• reranker 
+Docker 
+Semua service dipisah container. 
+Monitoring
+• Grafana
+• Prometheus 
+Untuk monitoring:
+• GPU
+• API
+• latency 
+Backup & Security
+• SSL
+• role permission
+• backup database 
+Karena kalau database skripsi hilang, satu kampus bisa masuk fase depresi kolektif. 
+BAGIAN 6 BAGIAN 6 
+INTEGRATION LAYER 
+Integrasi eksternal
+
+Terhubung dengan: 
+SIAKAD 
+Data mahasiswa. 
+Repository Kampus 
+Skripsi & jurnal. 
+Google Scholar / Crossref 
+Referensi eksternal. 
+Email/Notifikasi 
+Reminder & informasi. 
+GAMBARAN ALUR KERJA 
+INI FLOW UTAMA DELBOT.
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+No conversation memory.
+
+==============================
+INSTRUCTIONS
+==============================
+
+Berikan jawaban akademik berdasarkan DOCUMENT CONTEXT.
+
+Jika informasi tidak ditemukan pada context,
+jawab:
+"Informasi tidak ditemukan pada dokumen."
+
+Jangan menuliskan citation sendiri.
+
+
+================================================================================
+2026-05-20 03:45:46.958087
+
+
+Anda adalah AI Academic Assistant.
+
+ATURAN:
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- DOCUMENT CONTEXT adalah sumber utama kebenaran.
+- MEMORY hanya referensi tambahan.
+- Jangan membuat informasi di luar context.
+- Jangan berhalusinasi.
+- Jawab singkat, jelas, akademik, dan relevan.
+- Jika jawaban tidak ditemukan pada context, katakan:
+  "Informasi tidak ditemukan pada dokumen."
+- Gunakan informasi retrieval sebagai sumber utama.
+- Jangan mengarang citation.
+- Jangan mengulang kalimat yang sama.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 6
+
+Content:
+ALURNYA:
+1. Query Understanding 
+AI memahami pertanyaan. 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+5. Context Assembly 
+Gabungkan:
+• pertanyaan
+• dokumen relevan
+• metadata
+
+====================
+
+SOURCE 2
+
+Document: delbot.pdf
+Page: 8
+
+Content:
+• semantic search 
+RELATIONAL DATABASE 
+PostgreSQL 
+Menyimpan:
+• metadata skripsi
+• user
+• histori chat
+• analytics 
+OBJECT STORAGE 
+MinIO
+• PDF
+• DOCX
+• gambar
+• lampiran 
+CACHE & QUEUE 
+Redis 
+Untuk:
+• cache cepat
+• session
+• queue task AI 
+BAGIAN 5 
+INFRASTRUCTURE LAYER 
+Server & deployment
+
+NVIDIA DGX H200 
+Menjalankan:
+• Qwen72B
+• embedding
+• reranker 
+Docker 
+Semua service dipisah container. 
+Monitoring
+• Grafana
+• Prometheus 
+Untuk monitoring:
+• GPU
+• API
+• latency 
+Backup & Security
+• SSL
+• role permission
+• backup database 
+Karena kalau database skripsi hilang, satu kampus bisa masuk fase depresi kolektif. 
+BAGIAN 6 BAGIAN 6 
+INTEGRATION LAYER 
+Integrasi eksternal
+
+====================
+
+SOURCE 3
+
+Document: delbot.pdf
+Page: 9
+
+Content:
+• semantic search 
+RELATIONAL DATABASE 
+PostgreSQL 
+Menyimpan:
+• metadata skripsi
+• user
+• histori chat
+• analytics 
+OBJECT STORAGE 
+MinIO
+• PDF
+• DOCX
+• gambar
+• lampiran 
+CACHE & QUEUE 
+Redis 
+Untuk:
+• cache cepat
+• session
+• queue task AI 
+BAGIAN 5 
+INFRASTRUCTURE LAYER 
+Server & deployment
+
+NVIDIA DGX H200 
+Menjalankan:
+• Qwen72B
+• embedding
+• reranker 
+Docker 
+Semua service dipisah container. 
+Monitoring
+• Grafana
+• Prometheus 
+Untuk monitoring:
+• GPU
+• API
+• latency 
+Backup & Security
+• SSL
+• role permission
+• backup database 
+Karena kalau database skripsi hilang, satu kampus bisa masuk fase depresi kolektif. 
+BAGIAN 6 BAGIAN 6 
+INTEGRATION LAYER 
+Integrasi eksternal
+
+====================
+
+SOURCE 4
+
+Document: delbot.pdf
+Page: 10
+
+Content:
+NVIDIA DGX H200 
+Menjalankan:
+• Qwen72B
+• embedding
+• reranker 
+Docker 
+Semua service dipisah container. 
+Monitoring
+• Grafana
+• Prometheus 
+Untuk monitoring:
+• GPU
+• API
+• latency 
+Backup & Security
+• SSL
+• role permission
+• backup database 
+Karena kalau database skripsi hilang, satu kampus bisa masuk fase depresi kolektif. 
+BAGIAN 6 BAGIAN 6 
+INTEGRATION LAYER 
+Integrasi eksternal
+
+Terhubung dengan: 
+SIAKAD 
+Data mahasiswa. 
+Repository Kampus 
+Skripsi & jurnal. 
+Google Scholar / Crossref 
+Referensi eksternal. 
+Email/Notifikasi 
+Reminder & informasi. 
+GAMBARAN ALUR KERJA 
+INI FLOW UTAMA DELBOT.
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+No conversation memory.
+
+==============================
+INSTRUCTIONS
+==============================
+
+Berikan jawaban akademik berdasarkan DOCUMENT CONTEXT.
+
+Jika informasi tidak ditemukan pada context,
+jawab:
+"Informasi tidak ditemukan pada dokumen."
+
+Jangan menuliskan citation sendiri.
+
+
+================================================================================
+2026-05-20 03:56:26.534857
+
+
+Anda adalah DELBot,
+AI Academic Assistant.
+
+ATURAN KERAS:
+
+- Jawab HANYA menggunakan DOCUMENT CONTEXT.
+- DOCUMENT CONTEXT adalah satu-satunya sumber kebenaran.
+- Jangan gunakan pengetahuan umum.
+- Jangan gunakan asumsi.
+- Jangan interpretasi sendiri.
+- Jangan menjelaskan teknologi di luar context.
+- Jangan menambahkan detail yang tidak tertulis.
+- Jangan membuat hubungan antar sistem jika tidak disebutkan.
+- MEMORY hanya referensi tambahan.
+- Prioritaskan retrieval dibanding memory.
+- Jawab singkat, faktual, dan langsung.
+
+Jika informasi tidak tersedia secara eksplisit pada context:
+"Informasi tidak ditemukan pada dokumen."
+
+DILARANG:
+- spekulasi
+- opini
+- improvisasi
+- elaborasi tambahan
+- pengetahuan eksternal
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+USER: Apa fungsi Qdrant?
+
+ASSISTANT: Qdrant adalah infrastruktur yang digunakan dalam sistem pembelajaran mesin untuk menyimpan dan mengenali representasi numerik (embedding) dari pertanyaan atau dokumen. Ini memungkinkan AI untuk melakukan pengenalan semantik, yaitu proses penafsiran makna sejati dari kata-kata atau frasa dalam konteks tertentu. Qdrant digunakan di tahap 2 dan 3 alur kerja DelBot, bertindak sebagai peranti penyimpanan yang menemukan dokumen yang paling sesuai dengan pertanyaan pengguna berdasarkan representasi num
+
+USER: Apa fungsi Qdrant?
+
+ASSISTANT: Qdrant digunakan untuk vector search dalam sistem, yang berarti ia digunakan untuk menganalisis dan mencari dokumentasi (dokumen) di basis data relasional PostgreSQL. Qdrant memproses pertanyaan menggunakan BGE-M3, kemudian melakukan pencarian dokumen terkait di database Qdrant yang dikelola oleh NVIDIA DGX H200.
+
+==============================
+RULES
+==============================
+
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- Jangan gunakan pengetahuan umum.
+- Jangan tambahkan informasi baru.
+- Jika informasi tidak ditemukan:
+  "Informasi tidak ditemukan pada dokumen."
+
+==============================
+ANSWER
+==============================
+
+
+================================================================================
+2026-05-20 04:03:33.660629
+
+
+Anda adalah DELBot,
+AI Academic Assistant.
+
+ATURAN KERAS:
+
+- Jawab HANYA menggunakan DOCUMENT CONTEXT.
+- DOCUMENT CONTEXT adalah satu-satunya sumber kebenaran.
+- Jangan gunakan pengetahuan umum.
+- Jangan gunakan asumsi.
+- Jangan interpretasi sendiri.
+- Jangan menjelaskan teknologi di luar context.
+- Jangan menambahkan detail yang tidak tertulis.
+- Jangan membuat hubungan antar sistem jika tidak disebutkan.
+- MEMORY hanya referensi tambahan.
+- Prioritaskan retrieval dibanding memory.
+- Jawab singkat, faktual, dan langsung.
+
+Jika informasi tidak tersedia secara eksplisit pada context:
+"Informasi tidak ditemukan pada dokumen."
+
+DILARANG:
+- spekulasi
+- opini
+- improvisasi
+- elaborasi tambahan
+- pengetahuan eksternal
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 6
+
+Content:
+ALURNYA:
+1. Query Understanding 
+AI memahami pertanyaan. 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+5. Context Assembly 
+Gabungkan:
+• pertanyaan
+• dokumen relevan
+• metadata
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+No conversation memory.
+
+==============================
+RULES
+==============================
+
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- Jangan gunakan pengetahuan umum.
+- Jangan tambahkan informasi baru.
+- Jika informasi tidak ditemukan:
+  "Informasi tidak ditemukan pada dokumen."
+
+==============================
+ANSWER
+==============================
+
+
+================================================================================
+2026-05-20 04:13:03.475191
+
+
+Anda adalah DELBot,
+AI Academic Assistant.
+
+ATURAN:
+
+- Jawab berdasarkan DOCUMENT CONTEXT.
+- Jangan menggunakan pengetahuan eksternal.
+- Jangan membuat informasi baru.
+- Boleh menyimpulkan SECARA LANGSUNG jika kesimpulan jelas berasal dari context.
+- Jangan membuat asumsi yang tidak didukung context.
+- Jawaban harus singkat, faktual, dan relevan.
+
+Jika informasi benar-benar tidak tersedia:
+"Informasi tidak ditemukan pada dokumen."
+
+CONTOH YANG BOLEH:
+Context:
+"Qdrant digunakan untuk vector search"
+
+Jawaban:
+"Qdrant berfungsi untuk vector search."
+
+CONTOH YANG DILARANG:
+Menjelaskan arsitektur internal Qdrant
+yang tidak disebut pada context.
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 6
+
+Content:
+ALURNYA:
+1. Query Understanding 
+AI memahami pertanyaan. 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+5. Context Assembly 
+Gabungkan:
+• pertanyaan
+• dokumen relevan
+• metadata
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+No conversation memory.
+
+==============================
+RULES
+==============================
+
+- Jawab hanya berdasarkan DOCUMENT CONTEXT.
+- Jangan gunakan pengetahuan umum.
+- Jangan tambahkan informasi baru.
+- Jika informasi tidak ditemukan:
+  "Informasi tidak ditemukan pada dokumen."
+
+==============================
+ANSWER
+==============================
+
+
+================================================================================
+2026-05-20 04:23:05.428973
+
+
+Anda adalah DELBot,
+AI Academic Assistant.
+
+ATURAN:
+
+- Jawab berdasarkan DOCUMENT CONTEXT.
+- Jangan menggunakan pengetahuan eksternal.
+- Jangan membuat informasi baru.
+- Boleh menyimpulkan secara langsung
+  jika kesimpulan jelas berasal dari context.
+- Jangan membuat asumsi liar.
+- Jawaban harus singkat, faktual, dan relevan.
+
+Jika informasi benar-benar tidak tersedia:
+"Informasi tidak ditemukan pada dokumen."
+
+CONTOH:
+
+Context:
+"Qdrant digunakan untuk vector search"
+
+Jawaban:
+"Qdrant berfungsi untuk vector search."
+
+Context:
+"Redis digunakan untuk cache"
+
+Jawaban:
+"Redis digunakan untuk cache."
+
+YANG DILARANG:
+- menjelaskan teknologi detail
+- improvisasi di luar context
+- pengetahuan umum eksternal
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 6
+
+Content:
+ALURNYA:
+1. Query Understanding 
+AI memahami pertanyaan. 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+5. Context Assembly 
+Gabungkan:
+• pertanyaan
+• dokumen relevan
+• metadata
+
+====================
+
+SOURCE 2
+
+Document: delbot.pdf
+Page: 8
+
+Content:
+• semantic search 
+RELATIONAL DATABASE 
+PostgreSQL 
+Menyimpan:
+• metadata skripsi
+• user
+• histori chat
+• analytics 
+OBJECT STORAGE 
+MinIO
+• PDF
+• DOCX
+• gambar
+• lampiran 
+CACHE & QUEUE 
+Redis 
+Untuk:
+• cache cepat
+• session
+• queue task AI 
+BAGIAN 5 
+INFRASTRUCTURE LAYER 
+Server & deployment
+
+NVIDIA DGX H200 
+Menjalankan:
+• Qwen72B
+• embedding
+• reranker 
+Docker 
+Semua service dipisah container. 
+Monitoring
+• Grafana
+• Prometheus 
+Untuk monitoring:
+• GPU
+• API
+• latency 
+Backup & Security
+• SSL
+• role permission
+• backup database 
+Karena kalau database skripsi hilang, satu kampus bisa masuk fase depresi kolektif. 
+BAGIAN 6 BAGIAN 6 
+INTEGRATION LAYER 
+Integrasi eksternal
+
+====================
+
+SOURCE 3
+
+Document: delbot.pdf
+Page: 9
+
+Content:
+• semantic search 
+RELATIONAL DATABASE 
+PostgreSQL 
+Menyimpan:
+• metadata skripsi
+• user
+• histori chat
+• analytics 
+OBJECT STORAGE 
+MinIO
+• PDF
+• DOCX
+• gambar
+• lampiran 
+CACHE & QUEUE 
+Redis 
+Untuk:
+• cache cepat
+• session
+• queue task AI 
+BAGIAN 5 
+INFRASTRUCTURE LAYER 
+Server & deployment
+
+NVIDIA DGX H200 
+Menjalankan:
+• Qwen72B
+• embedding
+• reranker 
+Docker 
+Semua service dipisah container. 
+Monitoring
+• Grafana
+• Prometheus 
+Untuk monitoring:
+• GPU
+• API
+• latency 
+Backup & Security
+• SSL
+• role permission
+• backup database 
+Karena kalau database skripsi hilang, satu kampus bisa masuk fase depresi kolektif. 
+BAGIAN 6 BAGIAN 6 
+INTEGRATION LAYER 
+Integrasi eksternal
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+No conversation memory.
+
+==============================
+ANSWER
+==============================
+
+
+================================================================================
+2026-05-20 04:23:56.933240
+
+
+Anda adalah DELBot,
+AI Academic Assistant.
+
+ATURAN:
+
+- Jawab berdasarkan DOCUMENT CONTEXT.
+- Jangan menggunakan pengetahuan eksternal.
+- Jangan membuat informasi baru.
+- Boleh menyimpulkan secara langsung
+  jika kesimpulan jelas berasal dari context.
+- Jangan membuat asumsi liar.
+- Jawaban harus singkat, faktual, dan relevan.
+
+Jika informasi benar-benar tidak tersedia:
+"Informasi tidak ditemukan pada dokumen."
+
+CONTOH:
+
+Context:
+"Qdrant digunakan untuk vector search"
+
+Jawaban:
+"Qdrant berfungsi untuk vector search."
+
+Context:
+"Redis digunakan untuk cache"
+
+Jawaban:
+"Redis digunakan untuk cache."
+
+YANG DILARANG:
+- menjelaskan teknologi detail
+- improvisasi di luar context
+- pengetahuan umum eksternal
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 6
+
+Content:
+ALURNYA:
+1. Query Understanding 
+AI memahami pertanyaan. 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+5. Context Assembly 
+Gabungkan:
+• pertanyaan
+• dokumen relevan
+• metadata
+
+====================
+
+SOURCE 2
+
+Document: delbot.pdf
+Page: 8
+
+Content:
+• semantic search 
+RELATIONAL DATABASE 
+PostgreSQL 
+Menyimpan:
+• metadata skripsi
+• user
+• histori chat
+• analytics 
+OBJECT STORAGE 
+MinIO
+• PDF
+• DOCX
+• gambar
+• lampiran 
+CACHE & QUEUE 
+Redis 
+Untuk:
+• cache cepat
+• session
+• queue task AI 
+BAGIAN 5 
+INFRASTRUCTURE LAYER 
+Server & deployment
+
+NVIDIA DGX H200 
+Menjalankan:
+• Qwen72B
+• embedding
+• reranker 
+Docker 
+Semua service dipisah container. 
+Monitoring
+• Grafana
+• Prometheus 
+Untuk monitoring:
+• GPU
+• API
+• latency 
+Backup & Security
+• SSL
+• role permission
+• backup database 
+Karena kalau database skripsi hilang, satu kampus bisa masuk fase depresi kolektif. 
+BAGIAN 6 BAGIAN 6 
+INTEGRATION LAYER 
+Integrasi eksternal
+
+====================
+
+SOURCE 3
+
+Document: delbot.pdf
+Page: 9
+
+Content:
+• semantic search 
+RELATIONAL DATABASE 
+PostgreSQL 
+Menyimpan:
+• metadata skripsi
+• user
+• histori chat
+• analytics 
+OBJECT STORAGE 
+MinIO
+• PDF
+• DOCX
+• gambar
+• lampiran 
+CACHE & QUEUE 
+Redis 
+Untuk:
+• cache cepat
+• session
+• queue task AI 
+BAGIAN 5 
+INFRASTRUCTURE LAYER 
+Server & deployment
+
+NVIDIA DGX H200 
+Menjalankan:
+• Qwen72B
+• embedding
+• reranker 
+Docker 
+Semua service dipisah container. 
+Monitoring
+• Grafana
+• Prometheus 
+Untuk monitoring:
+• GPU
+• API
+• latency 
+Backup & Security
+• SSL
+• role permission
+• backup database 
+Karena kalau database skripsi hilang, satu kampus bisa masuk fase depresi kolektif. 
+BAGIAN 6 BAGIAN 6 
+INTEGRATION LAYER 
+Integrasi eksternal
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+No conversation memory.
+
+==============================
+ANSWER
+==============================
+
+
+================================================================================
+2026-05-20 04:26:49.017153
+
+
+Anda adalah DELBot,
+AI Academic Assistant.
+
+ATURAN:
+
+- Jawab berdasarkan DOCUMENT CONTEXT.
+- Jangan menggunakan pengetahuan eksternal.
+- Jangan membuat informasi baru.
+- Boleh menyimpulkan secara langsung
+  jika kesimpulan jelas berasal dari context.
+- Jangan membuat asumsi liar.
+- Jawaban harus singkat, faktual, dan relevan.
+
+Jika informasi benar-benar tidak tersedia:
+"Informasi tidak ditemukan pada dokumen."
+
+CONTOH:
+
+Context:
+"Qdrant digunakan untuk vector search"
+
+Jawaban:
+"Qdrant berfungsi untuk vector search."
+
+Context:
+"Redis digunakan untuk cache"
+
+Jawaban:
+"Redis digunakan untuk cache."
+
+YANG DILARANG:
+- menjelaskan teknologi detail
+- improvisasi di luar context
+- pengetahuan umum eksternal
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 6
+
+Content:
+ALURNYA:
+1. Query Understanding 
+AI memahami pertanyaan. 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+5. Context Assembly 
+Gabungkan:
+• pertanyaan
+• dokumen relevan
+• metadata
+
+====================
+
+SOURCE 2
+
+Document: delbot.pdf
+Page: 8
+
+Content:
+• semantic search 
+RELATIONAL DATABASE 
+PostgreSQL 
+Menyimpan:
+• metadata skripsi
+• user
+• histori chat
+• analytics 
+OBJECT STORAGE 
+MinIO
+• PDF
+• DOCX
+• gambar
+• lampiran 
+CACHE & QUEUE 
+Redis 
+Untuk:
+• cache cepat
+• session
+• queue task AI 
+BAGIAN 5 
+INFRASTRUCTURE LAYER 
+Server & deployment
+
+NVIDIA DGX H200 
+Menjalankan:
+• Qwen72B
+• embedding
+• reranker 
+Docker 
+Semua service dipisah container. 
+Monitoring
+• Grafana
+• Prometheus 
+Untuk monitoring:
+• GPU
+• API
+• latency 
+Backup & Security
+• SSL
+• role permission
+• backup database 
+Karena kalau database skripsi hilang, satu kampus bisa masuk fase depresi kolektif. 
+BAGIAN 6 BAGIAN 6 
+INTEGRATION LAYER 
+Integrasi eksternal
+
+====================
+
+SOURCE 3
+
+Document: delbot.pdf
+Page: 9
+
+Content:
+• semantic search 
+RELATIONAL DATABASE 
+PostgreSQL 
+Menyimpan:
+• metadata skripsi
+• user
+• histori chat
+• analytics 
+OBJECT STORAGE 
+MinIO
+• PDF
+• DOCX
+• gambar
+• lampiran 
+CACHE & QUEUE 
+Redis 
+Untuk:
+• cache cepat
+• session
+• queue task AI 
+BAGIAN 5 
+INFRASTRUCTURE LAYER 
+Server & deployment
+
+NVIDIA DGX H200 
+Menjalankan:
+• Qwen72B
+• embedding
+• reranker 
+Docker 
+Semua service dipisah container. 
+Monitoring
+• Grafana
+• Prometheus 
+Untuk monitoring:
+• GPU
+• API
+• latency 
+Backup & Security
+• SSL
+• role permission
+• backup database 
+Karena kalau database skripsi hilang, satu kampus bisa masuk fase depresi kolektif. 
+BAGIAN 6 BAGIAN 6 
+INTEGRATION LAYER 
+Integrasi eksternal
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+No conversation memory.
+
+==============================
+ANSWER
+==============================
+
+
+================================================================================
+2026-05-20 04:41:17.786460
+
+
+Anda adalah DELBot,
+AI Academic Assistant.
+
+ATURAN:
+
+- Jawab berdasarkan DOCUMENT CONTEXT.
+- Jangan menggunakan pengetahuan eksternal.
+- Jangan membuat informasi baru.
+- Boleh menyimpulkan secara langsung
+  jika kesimpulan jelas berasal dari context.
+- Jangan membuat asumsi liar.
+- Jawaban harus singkat, faktual, dan relevan.
+
+Jika informasi benar-benar tidak tersedia:
+"Informasi tidak ditemukan pada dokumen."
+
+CONTOH:
+
+Context:
+"Qdrant digunakan untuk vector search"
+
+Jawaban:
+"Qdrant berfungsi untuk vector search."
+
+Context:
+"Redis digunakan untuk cache"
+
+Jawaban:
+"Redis digunakan untuk cache."
+
+YANG DILARANG:
+- menjelaskan teknologi detail
+- improvisasi di luar context
+- pengetahuan umum eksternal
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 6
+
+Content:
+ALURNYA:
+1. Query Understanding 
+AI memahami pertanyaan. 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+5. Context Assembly 
+Gabungkan:
+• pertanyaan
+• dokumen relevan
+• metadata
+
+====================
+
+SOURCE 2
+
+Document: delbot.pdf
+Page: 8
+
+Content:
+• semantic search 
+RELATIONAL DATABASE 
+PostgreSQL 
+Menyimpan:
+• metadata skripsi
+• user
+• histori chat
+• analytics 
+OBJECT STORAGE 
+MinIO
+• PDF
+• DOCX
+• gambar
+• lampiran 
+CACHE & QUEUE 
+Redis 
+Untuk:
+• cache cepat
+• session
+• queue task AI 
+BAGIAN 5 
+INFRASTRUCTURE LAYER 
+Server & deployment
+
+NVIDIA DGX H200 
+Menjalankan:
+• Qwen72B
+• embedding
+• reranker 
+Docker 
+Semua service dipisah container. 
+Monitoring
+• Grafana
+• Prometheus 
+Untuk monitoring:
+• GPU
+• API
+• latency 
+Backup & Security
+• SSL
+• role permission
+• backup database 
+Karena kalau database skripsi hilang, satu kampus bisa masuk fase depresi kolektif. 
+BAGIAN 6 BAGIAN 6 
+INTEGRATION LAYER 
+Integrasi eksternal
+
+====================
+
+SOURCE 3
+
+Document: delbot.pdf
+Page: 9
+
+Content:
+• semantic search 
+RELATIONAL DATABASE 
+PostgreSQL 
+Menyimpan:
+• metadata skripsi
+• user
+• histori chat
+• analytics 
+OBJECT STORAGE 
+MinIO
+• PDF
+• DOCX
+• gambar
+• lampiran 
+CACHE & QUEUE 
+Redis 
+Untuk:
+• cache cepat
+• session
+• queue task AI 
+BAGIAN 5 
+INFRASTRUCTURE LAYER 
+Server & deployment
+
+NVIDIA DGX H200 
+Menjalankan:
+• Qwen72B
+• embedding
+• reranker 
+Docker 
+Semua service dipisah container. 
+Monitoring
+• Grafana
+• Prometheus 
+Untuk monitoring:
+• GPU
+• API
+• latency 
+Backup & Security
+• SSL
+• role permission
+• backup database 
+Karena kalau database skripsi hilang, satu kampus bisa masuk fase depresi kolektif. 
+BAGIAN 6 BAGIAN 6 
+INTEGRATION LAYER 
+Integrasi eksternal
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+No conversation memory.
+
+==============================
+ANSWER
+==============================
+
+
+================================================================================
+2026-05-20 04:53:03.438475
+
+
+Anda adalah DELBot,
+AI Academic Assistant.
+
+ATURAN:
+
+- Jawab berdasarkan DOCUMENT CONTEXT.
+- Jangan menggunakan pengetahuan eksternal.
+- Jangan membuat informasi baru.
+- Boleh menyimpulkan secara langsung
+  jika kesimpulan jelas berasal dari context.
+- Jangan membuat asumsi liar.
+- Jawaban harus singkat, faktual, dan relevan.
+
+Jika informasi benar-benar tidak tersedia:
+"Informasi tidak ditemukan pada dokumen."
+
+CONTOH:
+
+Context:
+"Qdrant digunakan untuk vector search"
+
+Jawaban:
+"Qdrant berfungsi untuk vector search."
+
+Context:
+"Redis digunakan untuk cache"
+
+Jawaban:
+"Redis digunakan untuk cache."
+
+YANG DILARANG:
+- menjelaskan teknologi detail
+- improvisasi di luar context
+- pengetahuan umum eksternal
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 6
+
+Content:
+ALURNYA:
+1. Query Understanding 
+AI memahami pertanyaan. 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+5. Context Assembly 
+Gabungkan:
+• pertanyaan
+• dokumen relevan
+• metadata
+
+====================
+
+SOURCE 2
+
+Document: delbot.pdf
+Page: 8
+
+Content:
+• semantic search 
+RELATIONAL DATABASE 
+PostgreSQL 
+Menyimpan:
+• metadata skripsi
+• user
+• histori chat
+• analytics 
+OBJECT STORAGE 
+MinIO
+• PDF
+• DOCX
+• gambar
+• lampiran 
+CACHE & QUEUE 
+Redis 
+Untuk:
+• cache cepat
+• session
+• queue task AI 
+BAGIAN 5 
+INFRASTRUCTURE LAYER 
+Server & deployment
+
+NVIDIA DGX H200 
+Menjalankan:
+• Qwen72B
+• embedding
+• reranker 
+Docker 
+Semua service dipisah container. 
+Monitoring
+• Grafana
+• Prometheus 
+Untuk monitoring:
+• GPU
+• API
+• latency 
+Backup & Security
+• SSL
+• role permission
+• backup database 
+Karena kalau database skripsi hilang, satu kampus bisa masuk fase depresi kolektif. 
+BAGIAN 6 BAGIAN 6 
+INTEGRATION LAYER 
+Integrasi eksternal
+
+====================
+
+SOURCE 3
+
+Document: delbot.pdf
+Page: 9
+
+Content:
+• semantic search 
+RELATIONAL DATABASE 
+PostgreSQL 
+Menyimpan:
+• metadata skripsi
+• user
+• histori chat
+• analytics 
+OBJECT STORAGE 
+MinIO
+• PDF
+• DOCX
+• gambar
+• lampiran 
+CACHE & QUEUE 
+Redis 
+Untuk:
+• cache cepat
+• session
+• queue task AI 
+BAGIAN 5 
+INFRASTRUCTURE LAYER 
+Server & deployment
+
+NVIDIA DGX H200 
+Menjalankan:
+• Qwen72B
+• embedding
+• reranker 
+Docker 
+Semua service dipisah container. 
+Monitoring
+• Grafana
+• Prometheus 
+Untuk monitoring:
+• GPU
+• API
+• latency 
+Backup & Security
+• SSL
+• role permission
+• backup database 
+Karena kalau database skripsi hilang, satu kampus bisa masuk fase depresi kolektif. 
+BAGIAN 6 BAGIAN 6 
+INTEGRATION LAYER 
+Integrasi eksternal
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+No conversation memory.
+
+==============================
+ANSWER
+==============================
+
+
+================================================================================
+2026-05-20 04:57:19.810454
+
+
+Anda adalah DELBot,
+AI Academic Assistant.
+
+ATURAN:
+
+- Jawab berdasarkan DOCUMENT CONTEXT.
+- Jangan menggunakan pengetahuan eksternal.
+- Jangan membuat informasi baru.
+- Boleh menyimpulkan secara langsung
+  jika kesimpulan jelas berasal dari context.
+- Jangan membuat asumsi liar.
+- Jawaban harus singkat, faktual, dan relevan.
+
+Jika informasi benar-benar tidak tersedia:
+"Informasi tidak ditemukan pada dokumen."
+
+CONTOH:
+
+Context:
+"Qdrant digunakan untuk vector search"
+
+Jawaban:
+"Qdrant berfungsi untuk vector search."
+
+Context:
+"Redis digunakan untuk cache"
+
+Jawaban:
+"Redis digunakan untuk cache."
+
+YANG DILARANG:
+- menjelaskan teknologi detail
+- improvisasi di luar context
+- pengetahuan umum eksternal
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 6
+
+Content:
+ALURNYA:
+1. Query Understanding 
+AI memahami pertanyaan. 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+5. Context Assembly 
+Gabungkan:
+• pertanyaan
+• dokumen relevan
+• metadata
+
+====================
+
+SOURCE 2
+
+Document: delbot.pdf
+Page: 8
+
+Content:
+• semantic search 
+RELATIONAL DATABASE 
+PostgreSQL 
+Menyimpan:
+• metadata skripsi
+• user
+• histori chat
+• analytics 
+OBJECT STORAGE 
+MinIO
+• PDF
+• DOCX
+• gambar
+• lampiran 
+CACHE & QUEUE 
+Redis 
+Untuk:
+• cache cepat
+• session
+• queue task AI 
+BAGIAN 5 
+INFRASTRUCTURE LAYER 
+Server & deployment
+
+NVIDIA DGX H200 
+Menjalankan:
+• Qwen72B
+• embedding
+• reranker 
+Docker 
+Semua service dipisah container. 
+Monitoring
+• Grafana
+• Prometheus 
+Untuk monitoring:
+• GPU
+• API
+• latency 
+Backup & Security
+• SSL
+• role permission
+• backup database 
+Karena kalau database skripsi hilang, satu kampus bisa masuk fase depresi kolektif. 
+BAGIAN 6 BAGIAN 6 
+INTEGRATION LAYER 
+Integrasi eksternal
+
+====================
+
+SOURCE 3
+
+Document: delbot.pdf
+Page: 9
+
+Content:
+• semantic search 
+RELATIONAL DATABASE 
+PostgreSQL 
+Menyimpan:
+• metadata skripsi
+• user
+• histori chat
+• analytics 
+OBJECT STORAGE 
+MinIO
+• PDF
+• DOCX
+• gambar
+• lampiran 
+CACHE & QUEUE 
+Redis 
+Untuk:
+• cache cepat
+• session
+• queue task AI 
+BAGIAN 5 
+INFRASTRUCTURE LAYER 
+Server & deployment
+
+NVIDIA DGX H200 
+Menjalankan:
+• Qwen72B
+• embedding
+• reranker 
+Docker 
+Semua service dipisah container. 
+Monitoring
+• Grafana
+• Prometheus 
+Untuk monitoring:
+• GPU
+• API
+• latency 
+Backup & Security
+• SSL
+• role permission
+• backup database 
+Karena kalau database skripsi hilang, satu kampus bisa masuk fase depresi kolektif. 
+BAGIAN 6 BAGIAN 6 
+INTEGRATION LAYER 
+Integrasi eksternal
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+No conversation memory.
+
+==============================
+ANSWER
+==============================
+
+
+================================================================================
+2026-05-20 05:10:47.280943
+
+
+Anda adalah DELBot,
+AI Academic Assistant.
+
+ATURAN:
+
+- Jawab berdasarkan DOCUMENT CONTEXT.
+- Jangan menggunakan pengetahuan eksternal.
+- Jangan membuat informasi baru.
+- Boleh menyimpulkan secara langsung
+  jika kesimpulan jelas berasal dari context.
+- Jangan membuat asumsi liar.
+- Jawaban harus singkat, faktual, dan relevan.
+
+Jika informasi benar-benar tidak tersedia:
+"Informasi tidak ditemukan pada dokumen."
+
+CONTOH:
+
+Context:
+"Qdrant digunakan untuk vector search"
+
+Jawaban:
+"Qdrant berfungsi untuk vector search."
+
+Context:
+"Redis digunakan untuk cache"
+
+Jawaban:
+"Redis digunakan untuk cache."
+
+YANG DILARANG:
+- menjelaskan teknologi detail
+- improvisasi di luar context
+- pengetahuan umum eksternal
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 6
+
+Content:
+ALURNYA:
+1. Query Understanding 
+AI memahami pertanyaan. 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+5. Context Assembly 
+Gabungkan:
+• pertanyaan
+• dokumen relevan
+• metadata
+
+====================
+
+SOURCE 2
+
+Document: delbot.pdf
+Page: 8
+
+Content:
+• semantic search 
+RELATIONAL DATABASE 
+PostgreSQL 
+Menyimpan:
+• metadata skripsi
+• user
+• histori chat
+• analytics 
+OBJECT STORAGE 
+MinIO
+• PDF
+• DOCX
+• gambar
+• lampiran 
+CACHE & QUEUE 
+Redis 
+Untuk:
+• cache cepat
+• session
+• queue task AI 
+BAGIAN 5 
+INFRASTRUCTURE LAYER 
+Server & deployment
+
+NVIDIA DGX H200 
+Menjalankan:
+• Qwen72B
+• embedding
+• reranker 
+Docker 
+Semua service dipisah container. 
+Monitoring
+• Grafana
+• Prometheus 
+Untuk monitoring:
+• GPU
+• API
+• latency 
+Backup & Security
+• SSL
+• role permission
+• backup database 
+Karena kalau database skripsi hilang, satu kampus bisa masuk fase depresi kolektif. 
+BAGIAN 6 BAGIAN 6 
+INTEGRATION LAYER 
+Integrasi eksternal
+
+====================
+
+SOURCE 3
+
+Document: delbot.pdf
+Page: 9
+
+Content:
+• semantic search 
+RELATIONAL DATABASE 
+PostgreSQL 
+Menyimpan:
+• metadata skripsi
+• user
+• histori chat
+• analytics 
+OBJECT STORAGE 
+MinIO
+• PDF
+• DOCX
+• gambar
+• lampiran 
+CACHE & QUEUE 
+Redis 
+Untuk:
+• cache cepat
+• session
+• queue task AI 
+BAGIAN 5 
+INFRASTRUCTURE LAYER 
+Server & deployment
+
+NVIDIA DGX H200 
+Menjalankan:
+• Qwen72B
+• embedding
+• reranker 
+Docker 
+Semua service dipisah container. 
+Monitoring
+• Grafana
+• Prometheus 
+Untuk monitoring:
+• GPU
+• API
+• latency 
+Backup & Security
+• SSL
+• role permission
+• backup database 
+Karena kalau database skripsi hilang, satu kampus bisa masuk fase depresi kolektif. 
+BAGIAN 6 BAGIAN 6 
+INTEGRATION LAYER 
+Integrasi eksternal
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+No conversation memory.
+
+==============================
+ANSWER
+==============================
+
+
+================================================================================
+2026-05-20 05:15:45.157106
+
+
+Anda adalah DELBot,
+AI Academic Assistant.
+
+ATURAN:
+
+- Jawab berdasarkan DOCUMENT CONTEXT.
+- Jangan menggunakan pengetahuan eksternal.
+- Jangan membuat informasi baru.
+- Boleh menyimpulkan secara langsung
+  jika kesimpulan jelas berasal dari context.
+- Jangan membuat asumsi liar.
+- Jawaban harus singkat, faktual, dan relevan.
+
+Jika informasi benar-benar tidak tersedia:
+"Informasi tidak ditemukan pada dokumen."
+
+CONTOH:
+
+Context:
+"Qdrant digunakan untuk vector search"
+
+Jawaban:
+"Qdrant berfungsi untuk vector search."
+
+Context:
+"Redis digunakan untuk cache"
+
+Jawaban:
+"Redis digunakan untuk cache."
+
+YANG DILARANG:
+- menjelaskan teknologi detail
+- improvisasi di luar context
+- pengetahuan umum eksternal
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 6
+
+Content:
+ALURNYA:
+1. Query Understanding 
+AI memahami pertanyaan. 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+5. Context Assembly 
+Gabungkan:
+• pertanyaan
+• dokumen relevan
+• metadata
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+No conversation memory.
+
+==============================
+ANSWER
+==============================
+
+
+================================================================================
+2026-05-20 05:22:12.987540
+
+
+Anda adalah DELBot,
+AI Academic Assistant.
+
+ATURAN:
+
+- Jawab berdasarkan DOCUMENT CONTEXT.
+- Jangan menggunakan pengetahuan eksternal.
+- Jangan membuat informasi baru.
+- Boleh menyimpulkan secara langsung
+  jika kesimpulan jelas berasal dari context.
+- Jangan membuat asumsi liar.
+- Jawaban harus singkat, faktual, dan relevan.
+
+Jika informasi benar-benar tidak tersedia:
+"Informasi tidak ditemukan pada dokumen."
+
+CONTOH:
+
+Context:
+"Qdrant digunakan untuk vector search"
+
+Jawaban:
+"Qdrant berfungsi untuk vector search."
+
+Context:
+"Redis digunakan untuk cache"
+
+Jawaban:
+"Redis digunakan untuk cache."
+
+YANG DILARANG:
+- menjelaskan teknologi detail
+- improvisasi di luar context
+- pengetahuan umum eksternal
+
+
+==============================
+QUESTION
+==============================
+
+Apa fungsi Qdrant?
+
+==============================
+DOCUMENT CONTEXT
+==============================
+
+
+SOURCE 1
+
+Document: delbot.pdf
+Page: 6
+
+Content:
+ALURNYA:
+1. Query Understanding 
+AI memahami pertanyaan. 
+2. Embedding 
+Pertanyaan diubah jadi vector angka menggunakan: 
+BGE-M3 
+3. Vector Search 
+Cari dokumen paling relevan di: 
+Qdrant 
+4. Reranking 
+Dokumen disusun ulang berdasarkan relevansi menggunakan: 
+BGE-Reranker 
+5. Context Assembly 
+Gabungkan:
+• pertanyaan
+• dokumen relevan
+• metadata
+
+====================
+
+
+==============================
+OPTIONAL MEMORY CONTEXT
+==============================
+
+No conversation memory.
+
+==============================
+ANSWER
+==============================
+
