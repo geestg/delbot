@@ -27,6 +27,7 @@ python-multipart
 
 numpy
 scikit-learn
+rank-bm25
 
 tqdm
 rich
